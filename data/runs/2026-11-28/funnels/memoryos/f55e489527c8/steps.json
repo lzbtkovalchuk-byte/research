@@ -1,0 +1,666 @@
+{
+  "url": "http://start.memoryos.com/hp?mos_cfg=newtexts2",
+  "key": "start.memoryos.com/hp?mos_cfg=newtexts2",
+  "why": "ad",
+  "ads": 4,
+  "adShot": "memoryos-f55e489527c8.webp",
+  "adId": "1026211763696890",
+  "dir": "funnels/memoryos/f55e489527c8",
+  "stop": "paywall",
+  "proxied": true,
+  "email": "ye.lyzavetabaz.yla@gmail.com",
+  "emailNote": null,
+  "signedUp": null,
+  "restartUrl": null,
+  "finalUrl": "https://start.memoryos.com/hp/reserve?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJuYW1lIjoiQWxleCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJQZXJzb25hbCBkZXZlbG9wbWVudCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOnRydWUsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiZW1haWwiOiJ5ZS5seXphdmV0YWJhei55bGFAZ21haWwuY29tIiwibmFtZSI6IkFsZXgifX0sInBheW1lbnRfYmFja19wYXRoIjoicmVzZXJ2ZSIsImhvbGlkYXlfcHJvbW8iOnsiaHAiOnsicHJvZHVjdF9zY29wZSI6ImRpc2NvdW50IiwiZGVjbGluZWQiOmZhbHNlfX19&qz=eyJ2ZXJzaW9uIjoxLCJmbG93SWQiOiJocCIsImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiY29tcGxldGVkIjp0cnVlfQ%3D%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IkV4cGVydCBMaWZldGltZSBQbGFuIn0%3D",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://start.memoryos.com/hp?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp",
+      "title": "Forgetting names and details even though you’re capable?",
+      "kind": "loader",
+      "text": "Forgetting names and details even though you’re capable?\nMemory slips are common and frustrating\n– but they’re reversible\nMost people struggle with these\nPreparing your memory insights\n83%",
+      "textHash": "47629dbf345e",
+      "dhash": "0011001100001111010011000000111100101111001001110000011100000010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "Preparing your memory insights"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.webp",
+      "url": "https://start.memoryos.com/hp/quiz/1?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/1",
+      "title": "Your Age Range",
+      "kind": "question",
+      "text": "PROFILE\nYour Age Range\nCompare your results with others in your age group\n☀️ 65+\n☕ 55 - 64\n🛋️ 45 - 54\n🍎 35 - 44\n🧠 25 - 34\n✍️ 18 - 24",
+      "textHash": "1d009b4f2a4f",
+      "dhash": "1000111000000111010011010110100101100001011000010100000100000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "☀️ 65+"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.webp",
+      "url": "https://start.memoryos.com/hp/quiz/2?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJyZXNlcnZlIiwiaG9saWRheV9wcm9tbyI6eyJocCI6eyJwcm9kdWN0X3Njb3BlIjoiZGlzY291bnQiLCJkZWNsaW5lZCI6ZmFsc2V9fX0%3D",
+      "path": "/hp/quiz/2",
+      "title": "Kickstarter's #1 App",
+      "kind": "info",
+      "text": "Kickstarter's #1 App\nBY THE WORLD MEMORY CHAMPION\n“memoryOS is light years Ahead of Others in Memory Space”\nAPP AND FOUNDER FEATURED ON\nCONTINUE",
+      "textHash": "7cd57c3108f3",
+      "dhash": "1001111100011011011011110001111100010011000001100110000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.webp",
+      "url": "https://start.memoryos.com/hp/quiz/3?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJyZXNlcnZlIiwiaG9saWRheV9wcm9tbyI6eyJocCI6eyJwcm9kdWN0X3Njb3BlIjoiZGlzY291bnQiLCJkZWNsaW5lZCI6ZmFsc2V9fX0%3D",
+      "path": "/hp/quiz/3",
+      "title": "Select your gender",
+      "kind": "question",
+      "text": "PROFILE\nSelect your gender\n👨\nMale\n👩\nFemale\n🤐\nSkip",
+      "textHash": "dd1cdb7fd5e9",
+      "dhash": "1000111000100011011000010110000110000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "👨 Male"
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.webp",
+      "url": "https://start.memoryos.com/hp/quiz/4?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJyZXNlcnZlIiwiaG9saWRheV9wcm9tbyI6eyJocCI6eyJwcm9kdWN0X3Njb3BlIjoiZGlzY291bnQiLCJkZWNsaW5lZCI6ZmFsc2V9fX0%3D",
+      "path": "/hp/quiz/4",
+      "title": "What would you use your superior memory for?",
+      "kind": "question",
+      "text": "PROFILE\nWhat would you use your superior memory for?\n🧠 Personal development\n👩‍💻 Professional advancement\n📚 Academic success\n🤝 Better social connections\n🧓 Health and aging concerns",
+      "textHash": "291553bbd64d",
+      "dhash": "0100110100101011010011010101110101001101010000010000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🧠 Personal development"
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.webp",
+      "url": "https://start.memoryos.com/hp/quiz/5?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/5",
+      "title": "Glad you're here!",
+      "kind": "info",
+      "text": "PROFILE\nGlad you're here!\nWe'll help you acquire the lifelong skill of remembering. First, let's dive into tailoring your personal plan.\nCONTINUE",
+      "textHash": "445bee98b174",
+      "dhash": "1100110000001011000011110000111000010011001001111001000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.webp",
+      "url": "https://start.memoryos.com/hp/quiz/6?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/6",
+      "title": "How often do you find yourself forgetting important information?",
+      "kind": "question",
+      "text": "PROFILE\nHow often do you find yourself forgetting important information?\n😌 Rarely\n🤔 Sometimes\n😅 Often\n😖 Always",
+      "textHash": "2c56f6e685b8",
+      "dhash": "1100110100011111011001110111000101100001010000011000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "😌 Rarely"
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.webp",
+      "url": "https://start.memoryos.com/hp/quiz/7?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/7",
+      "title": "Weak memory is not your fault",
+      "kind": "info",
+      "text": "PROFILE\nWeak memory is not your fault\n50% of what we try to learn slips away after the first hour, and over 90% after the first week. But don't worry! We have a powerful tool that will help you solve this problem.\nCONTINUE",
+      "textHash": "b4219611d0ce",
+      "dhash": "1100110000101011000011110001111101010101010011010000110001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 9,
+      "file": "09.webp",
+      "url": "https://start.memoryos.com/hp/quiz/8?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/8",
+      "title": "Forgetting what frustrates you the most?",
+      "kind": "question",
+      "text": "PROFILE\nForgetting what frustrates you the most?\nSelect all that apply\n🤓 Names\n📅 Dates & Birthdays\n💯 Numbers & Passwords\n✅ Daily routines & To-do lists\n📚 Learned knowledge & Facts\n🌍 Language Vocab\nCONTINUE",
+      "textHash": "85b64618d549",
+      "dhash": "0100110101001101011101010101110101001101010111010101000000001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🤓 Names",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 10,
+      "file": "10.webp",
+      "url": "https://start.memoryos.com/hp/quiz/9?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/9",
+      "title": "No worries! We got you!",
+      "kind": "info",
+      "text": "PROFILE\nNo worries! We got you!\nWith memoryOS you'll be able to easily remember all the important information!\nCONTINUE",
+      "textHash": "0005a946a199",
+      "dhash": "1100110000001011001011110001011001010011010010011001000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 11,
+      "file": "11.webp",
+      "url": "https://start.memoryos.com/hp/quiz/10?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/10",
+      "title": "Ever forget names right after an introduction?",
+      "kind": "question",
+      "text": "PROFILE\nEver forget names right after an introduction?\n😬 Often forget immediately\n🤔 Hit or miss with names\n😊 Usually remember well",
+      "textHash": "51372af6083d",
+      "dhash": "1100110100001111010011010100100100001001100000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "😬 Often forget immediately"
+      }
+    },
+    {
+      "n": 12,
+      "file": "12.webp",
+      "url": "https://start.memoryos.com/hp/quiz/11?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/11",
+      "title": "You'll easily remember names",
+      "kind": "info",
+      "text": "PROFILE\nYou'll easily remember names\nWith our gamified Names & Faces techniques, you'll effortlessly recall people's names!\nCONTINUE",
+      "textHash": "53a543c3f47b",
+      "dhash": "1100110001110001100001111000111001010101000101111010000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 13,
+      "file": "13.webp",
+      "url": "https://start.memoryos.com/hp/quiz/12?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/12",
+      "title": "Is age-related memory decline or dementia a concern for you or your loved ones?",
+      "kind": "question",
+      "text": "PROFILE\nIs age-related memory decline or dementia a concern for you or your loved ones?\n😟 Yes, it's a significant concern\n🤔 It's in the back of my mind\n😌 No, it's not really a concern at the moment",
+      "textHash": "2ee30c9cc035",
+      "dhash": "0100110100100111010111110101110100000001000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "😟 Yes, it's a significant concern"
+      }
+    },
+    {
+      "n": 14,
+      "file": "14.webp",
+      "url": "https://start.memoryos.com/hp/quiz/13?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/13",
+      "title": "Does recalling family stories take effort?",
+      "kind": "question",
+      "text": "PROFILE\nDoes recalling family stories take effort?\n😔 Yes, I have to try hard\n😐 Sometimes it's a struggle\n🙂 No, it comes naturally",
+      "textHash": "7ad94105859c",
+      "dhash": "0100110101011101010011010100110101001001001000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "😔 Yes, I have to try hard"
+      }
+    },
+    {
+      "n": 15,
+      "file": "15.webp",
+      "url": "https://start.memoryos.com/hp/quiz/14?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/14",
+      "title": "We all want to remember happy moments with our loved ones",
+      "kind": "info",
+      "text": "PROFILE\nWe all want to remember happy moments with our loved ones\nWith memoryOS, you'll be able to relive even more of those cherished memories.\nCONTINUE",
+      "textHash": "ced96b71e548",
+      "dhash": "0100110110001110000001110010011101001111000011010111000101001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 16,
+      "file": "16.webp",
+      "url": "https://start.memoryos.com/hp/quiz/15?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/15",
+      "title": "Which memory skills would you love to obtain?",
+      "kind": "question",
+      "text": "PERSONALITY\nWhich memory skills would you love to obtain?\nSelect all that apply\n🧑‍🤝‍🧑 Recalling Names & Faces\n📚 Facts & Information\n🔑 Passwords & Codes\n📅 Dates, Tasks and Events\n🌍 Language Vocab\nCONTINUE",
+      "textHash": "2621dd9ca4e5",
+      "dhash": "0100110100010111000111010101100101011101010110011000000000001001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🧑‍🤝‍🧑 Recalling Names & Faces",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 17,
+      "file": "17.webp",
+      "url": "https://start.memoryos.com/hp/quiz/16?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/16",
+      "title": "How many languages do you speak?",
+      "kind": "question",
+      "text": "PERSONALITY\nHow many languages do you speak?\n1\n2\n3\n4+",
+      "textHash": "1753cac985d3",
+      "dhash": "0100110101001101010010010110000101001001000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "1"
+      }
+    },
+    {
+      "n": 18,
+      "file": "18.webp",
+      "url": "https://start.memoryos.com/hp/quiz/17?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/17",
+      "title": "Would a better memory help your career?",
+      "kind": "question",
+      "text": "PERSONALITY\nWould a better memory help your career?\n👍 Yes\n🤷 Not sure",
+      "textHash": "8b4792b42cec",
+      "dhash": "0100110101010111011001010110000100000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "👍 Yes"
+      }
+    },
+    {
+      "n": 19,
+      "file": "19.webp",
+      "url": "https://start.memoryos.com/hp/quiz/18?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/18",
+      "title": "Do you associate regular brain and memory workouts with better performance at work?",
+      "kind": "question",
+      "text": "PERSONALITY\nDo you associate regular brain and memory workouts with better performance at work?\n🧠 Yes\n🤷 Not really",
+      "textHash": "11e9280bd435",
+      "dhash": "1100110001011101011100010110000110000000010000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🧠 Yes"
+      }
+    },
+    {
+      "n": 20,
+      "file": "20.webp",
+      "url": "https://start.memoryos.com/hp/quiz/19?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/19",
+      "title": "Do you sometimes need a friendly push to keep moving forward?",
+      "kind": "question",
+      "text": "PERSONALITY\nDo you sometimes need a friendly push to keep moving forward?\n🤝 Yes\n🤷 Not really",
+      "textHash": "e4923ce46be6",
+      "dhash": "0100110100001101010001010110000110000000010000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🤝 Yes"
+      }
+    },
+    {
+      "n": 21,
+      "file": "21.webp",
+      "url": "https://start.memoryos.com/hp/quiz/20?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/20",
+      "title": "A friendly push now and then can be a great motivator",
+      "kind": "loader",
+      "text": "PERSONALITY\nA friendly push now and then can be a great motivator\nWe'll consider how you feel about it for creating your growth plan.\nCONTINUE",
+      "textHash": "3bc835a8a303",
+      "dhash": "1100110001010011000111110000110000100011000100111100000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 22,
+      "file": "22.webp",
+      "url": "https://start.memoryos.com/hp/quiz/21?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/21",
+      "title": "You came to the right place!",
+      "kind": "social_proof",
+      "text": "PERSONALITY\nYou came to the right place!\nGet ready to join 100,000 early adopters who on average see a rapid increase in recall precision by +79% and recall speed by +57%\nCONTINUE",
+      "textHash": "323adf92da61",
+      "dhash": "0000110011000111000001110010011101000001010011011000010001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 23,
+      "file": "23.webp",
+      "url": "https://start.memoryos.com/hp/quiz/22?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/22",
+      "title": "Have you ever heard of a Mind Palace technique that Sherlock uses?",
+      "kind": "question",
+      "text": "PREFERENCES\nHave you ever heard of a Mind Palace technique that Sherlock uses?\n🧐 Yes\n🤔 Not sure",
+      "textHash": "958fa2c521d5",
+      "dhash": "0100110101001101010010010110000110000000010000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🧐 Yes"
+      }
+    },
+    {
+      "n": 24,
+      "file": "24.webp",
+      "url": "https://start.memoryos.com/hp/quiz/23?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/23",
+      "title": "See how it works for yourself!",
+      "kind": "info",
+      "text": "PREFERENCES\nSee how it works for yourself!\nOur patented Virtual Memory Palace technology, combined with Duolingo-like microlessons and proven learning techniques, helps people overcome the forgetting curve and retain essential knowledge.\nCONTINUE",
+      "textHash": "8195e238c999",
+      "dhash": "1000110000011111010011110110000101001101110011001011000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 25,
+      "file": "25.webp",
+      "url": "https://start.memoryos.com/hp/quiz/24?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/24",
+      "title": "Do you believe that everyone can develop a great memory?",
+      "kind": "question",
+      "text": "PREFERENCES\nDo you believe that everyone can develop a great memory?\n💡 Yes\n🤔 Not sure",
+      "textHash": "2690c951cb31",
+      "dhash": "0100111101000001011000010110000100000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "💡 Yes"
+      }
+    },
+    {
+      "n": 26,
+      "file": "26.webp",
+      "url": "https://start.memoryos.com/hp/quiz/25?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/25",
+      "title": "Meet the average “Joe” who perfected his memory",
+      "kind": "social_proof",
+      "text": "PREFERENCES\nMeet the average “Joe” who perfected his memory\nBefore co-founding memoryOS, Jonas von Essen went from struggling to remember to becoming a legend.\nTwo Times World Memory Champion\nWon “Jeopardy” TV show in Sweden\nWon “Who Wants to be a Millionaire”\nMemorized the first 100,000 Pi digits\nCONTINUE",
+      "textHash": "f35f417bc991",
+      "dhash": "1100111011001100000011110011001111001011010100110010001001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 27,
+      "file": "27.webp",
+      "url": "https://start.memoryos.com/hp/quiz/26?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/26",
+      "title": "You can achieve greatness too!",
+      "kind": "info",
+      "text": "PREFERENCES\nYou can achieve greatness too!\nJust make a quick memoryOS session a part of your daily routine. But don't worry, it's a joyful experience!\nCONTINUE",
+      "textHash": "c714df2c3003",
+      "dhash": "1100110010001110001010110010101101001111000000111001011001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 28,
+      "file": "28.webp",
+      "url": "https://start.memoryos.com/hp/quiz/27?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/27",
+      "title": "What type of learning do you prefer?",
+      "kind": "question",
+      "text": "PREFERENCES\nWhat type of learning do you prefer?\n🖼️ Visual - videos, images\n🎧 Auditory - podcasts, lectures\n📚 Reading - books, articles\n🛠️ Kinesthetic hands-on activities\n🎨 I have a mix of learning types",
+      "textHash": "80ac60a17a58",
+      "dhash": "0100111101001101010011010110110101000111000001010000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🖼️ Visual - videos, images"
+      }
+    },
+    {
+      "n": 29,
+      "file": "29.webp",
+      "url": "https://start.memoryos.com/hp/quiz/28?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/28",
+      "title": "What motivates you to stick to a memory improvement routine?",
+      "kind": "question",
+      "text": "PREFERENCES\nWhat motivates you to stick to a memory improvement routine?\n📈 Seeing tangible progress\n🎮 Gamified elements (points, rewards)\n🤝 Accountability from friends or community\n🌱 Personal satisfaction and growth\n🎨 I have a mix of motivations",
+      "textHash": "33352337fd6e",
+      "dhash": "1000111101011101010011110001001101001111000011010000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "📈 Seeing tangible progress"
+      }
+    },
+    {
+      "n": 30,
+      "file": "30.webp",
+      "url": "https://start.memoryos.com/hp/quiz/29?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/29",
+      "title": "Ready to embark on a journey to enhance your memory?",
+      "kind": "question",
+      "text": "PREFERENCES\nReady to embark on a journey to enhance your memory?\n🚀 Absolutely, let's get started!\n🤔 I'm curious to try",
+      "textHash": "8cb5bf4ecfcd",
+      "dhash": "0100110101001011011111010101000100000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🚀 Absolutely, let's get started!"
+      }
+    },
+    {
+      "n": 31,
+      "file": "31.webp",
+      "url": "https://start.memoryos.com/hp/quiz/30?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/30",
+      "title": "Set your daily commitment to develop a habit and stay motivated",
+      "kind": "question",
+      "text": "PREFERENCES\nSet your daily commitment to develop a habit and stay motivated\n🌱 5 min / day - Build Basics\n🌟 10 min / day - Enhance Skills\n🎯 15 min / day - Expand Knowledge\n🏆 20 min / day - Achieve Mastery",
+      "textHash": "d4ef1d009ea6",
+      "dhash": "0100111100001111000011010100111101000111000001010000100000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "🌱 5 min / day - Build Basics"
+      }
+    },
+    {
+      "n": 32,
+      "file": "32.webp",
+      "url": "https://start.memoryos.com/hp/quiz/32?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/32",
+      "title": "Enter your email to get your memoryOS plan",
+      "kind": "email",
+      "text": "Enter your email to get your memoryOS plan\n🔐 We respect your privacy and are committed to protecting your personal data.\nBy continuing you indicate that you've read and agree to our Terms Conditions & Privacy Policy.\nCONTINUE",
+      "textHash": "b6b81f12ec41",
+      "dhash": "0000111100000111001110110100101100000000000000000000000000001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "email": "ye.lyzavetabaz.yla@gmail.com",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 33,
+      "file": "33.webp",
+      "url": "https://start.memoryos.com/hp/quiz/33?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJ1c2VyX2FnZV9yYW5nZSI6IjU1IiwidXNlcl9nZW5kZXIiOiJtYWxlIiwidXNlcl9nb2FsIjoiUGVyc29uYWwgZGV2ZWxvcG1lbnQiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InJlc2VydmUiLCJob2xpZGF5X3Byb21vIjp7ImhwIjp7InByb2R1Y3Rfc2NvcGUiOiJkaXNjb3VudCIsImRlY2xpbmVkIjpmYWxzZX19fQ%3D%3D",
+      "path": "/hp/quiz/33",
+      "title": "How can we call you?",
+      "kind": "info",
+      "text": "How can we call you?\nCONTINUE",
+      "textHash": "873a88c93300",
+      "dhash": "0000111100110011110010000000000000000000000000000000000000001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 34,
+      "file": "34.webp",
+      "url": "https://start.memoryos.com/hp/quiz/34?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJuYW1lIjoiQWxleCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJQZXJzb25hbCBkZXZlbG9wbWVudCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOnRydWUsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiZW1haWwiOiJ5ZS5seXphdmV0YWJhei55bGFAZ21haWwuY29tIiwibmFtZSI6IkFsZXgifX0sInBheW1lbnRfYmFja19wYXRoIjoicmVzZXJ2ZSIsImhvbGlkYXlfcHJvbW8iOnsiaHAiOnsicHJvZHVjdF9zY29wZSI6ImRpc2NvdW50IiwiZGVjbGluZWQiOmZhbHNlfX19",
+      "path": "/hp/quiz/34",
+      "title": "Your personal memory growth plan is ready",
+      "kind": "info",
+      "text": "Your personal memory growth plan is ready\nMemory Level\nAfter using memoryOS\nToday\n+ 70% in 4 Weeks\nThe chart is a non-customized illustration based on average user data\nNow\n4.9 average rating on US App Store\nCONTINUE",
+      "textHash": "4aec612665c6",
+      "dhash": "0000101100110011001000110011101101101101010001010111110101001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 35,
+      "file": "35.webp",
+      "url": "https://start.memoryos.com/hp/waitlist?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJuYW1lIjoiQWxleCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJQZXJzb25hbCBkZXZlbG9wbWVudCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOnRydWUsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiZW1haWwiOiJ5ZS5seXphdmV0YWJhei55bGFAZ21haWwuY29tIiwibmFtZSI6IkFsZXgifX0sInBheW1lbnRfYmFja19wYXRoIjoicmVzZXJ2ZSIsImhvbGlkYXlfcHJvbW8iOnsiaHAiOnsicHJvZHVjdF9zY29wZSI6ImRpc2NvdW50IiwiZGVjbGluZWQiOmZhbHNlfX19&qz=eyJ2ZXJzaW9uIjoxLCJmbG93SWQiOiJocCIsImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiY29tcGxldGVkIjp0cnVlfQ%3D%3D",
+      "path": "/hp/waitlist",
+      "title": "",
+      "kind": "info",
+      "text": "",
+      "textHash": "3eb416223e9e",
+      "dhash": "0000000000000000000100000000100000001000000100000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default"
+      }
+    },
+    {
+      "n": 36,
+      "file": "36.webp",
+      "url": "https://start.memoryos.com/hp/waitlist?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJuYW1lIjoiQWxleCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJQZXJzb25hbCBkZXZlbG9wbWVudCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOnRydWUsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiZW1haWwiOiJ5ZS5seXphdmV0YWJhei55bGFAZ21haWwuY29tIiwibmFtZSI6IkFsZXgifX0sInBheW1lbnRfYmFja19wYXRoIjoicmVzZXJ2ZSIsImhvbGlkYXlfcHJvbW8iOnsiaHAiOnsicHJvZHVjdF9zY29wZSI6ImRpc2NvdW50IiwiZGVjbGluZWQiOmZhbHNlfX19&qz=eyJ2ZXJzaW9uIjoxLCJmbG93SWQiOiJocCIsImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiY29tcGxldGVkIjp0cnVlfQ%3D%3D",
+      "path": "/hp/waitlist",
+      "title": "Exclusive Black Friday Offer: Get Lifetime Access",
+      "kind": "social_proof",
+      "text": "Join the Waitlist\nExclusive Black Friday Offer: Get Lifetime Access\nNever pay for a subscription again\nJoin the Waitlist\nEnhance your memory with the #1 memory app\nJoin over 1,000,000 users, who discovered how powerful their memory is\nWhat is memoryOS\nWhat You Get Within Your memoryOS Plan\nStructured memory, dazzling recall speed, large memory capacity, high confidence, lifelong memory skills\nScientifically proven & time-tested methods\nWorld Memory Champion guidance throughout your gamified learning path\nLibrary of HD virtual Mind Palaces to serve as your mind storage space\nExclusive access to our Early Adopters private group\n950+ loci for mind storage space\n130+ interactive micro-lessons\n28 lifelong memory skills\nSpaced repetition mechanics\nPre-made HD virtual Mind Palaces\nAd immunity\nInfinite hearts\nYou will learn how to memorize:\n📃 Lists of items\n👤 Personal facts\n🧠 Study techniques\n📜 Study material\n🧪 Periodic table\n⏳ Historical timeline\n📖 General Knowledge\n🗝 Passwords\n📅 Dates of significant events\n🗺 Countries and Capitals\n💀 Anatomy\n🎂 Birthdays\n🎙 Long speeches\n🏁 Flags\n🗓 Keeping track of the years\n🔤 Vocabulary and phrases\n💯 Numbers\n🥸 Names\n📊 Complex data structures\n🔢 Long sequences of numbers\n💾 Binary digits\n🏎 Speed memorization\n🖼 Art\n♣️ Memorizing decks of cards\n💡 Concepts and figures\n🧮 More advanced number systems\n📚 Content of complete books\n🤯 Advanced study techniques\nRegister your interest\nAverage 'Joe' Who Perfected His Memory\nBefore co-creatin",
+      "textHash": "5d280547250f",
+      "dhash": "1000000010000000100000001000000010000000100110001001000010000000",
+      "h": 508,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Join the Waitlist"
+      }
+    },
+    {
+      "n": 37,
+      "file": "37.webp",
+      "url": "https://start.memoryos.com/hp/reserve?mos_cfg=newtexts2&gbv=eyJnYl92YWx1ZSI6MSwic2F2ZWRfYXQiOiIyMDI2LTExLTI4VDExOjUxOjA0LjAyNVoifQ%3D%3D&u=eyJjaWQiOiJiODM0NDBmOTg4OGJhNGVhZDQ2ZiIsImdjaWQiOiIxODQxODczOTM3LjE3OTU4NjY2NjUiLCJlbWFpbCI6InllLmx5emF2ZXRhYmF6LnlsYUBnbWFpbC5jb20iLCJuYW1lIjoiQWxleCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJQZXJzb25hbCBkZXZlbG9wbWVudCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOnRydWUsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiZW1haWwiOiJ5ZS5seXphdmV0YWJhei55bGFAZ21haWwuY29tIiwibmFtZSI6IkFsZXgifX0sInBheW1lbnRfYmFja19wYXRoIjoicmVzZXJ2ZSIsImhvbGlkYXlfcHJvbW8iOnsiaHAiOnsicHJvZHVjdF9zY29wZSI6ImRpc2NvdW50IiwiZGVjbGluZWQiOmZhbHNlfX19&qz=eyJ2ZXJzaW9uIjoxLCJmbG93SWQiOiJocCIsImNpZCI6ImI4MzQ0MGY5ODg4YmE0ZWFkNDZmIiwiY29tcGxldGVkIjp0cnVlfQ%3D%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IkV4cGVydCBMaWZldGltZSBQbGFuIn0%3D",
+      "path": "/hp/reserve",
+      "title": "Only 1,000",
+      "kind": "paywall",
+      "text": "Reserve for $9\nYou’re on the waitlist\nPeople on waitlist:\n20827\nLifetime accounts available:\n1000\nSUPER EARLY BIRD BONUS\nFirst 100 reservations get 100 free Loci Coins (worth $29.99) to unlock bonus palace rooms\nOnly 1,000\nLifetime Accounts. Reserve for $9.\nA refundable $9 deposit guarantees your account at $299 (valued at $950). Access starts today. The remaining $290 is due November 30.\nReserve My Account for $9\nNo thanks, I’ll take my chances\n20827\npeople on the waitlist first-come, first-served\n1000\nlifetime accounts go on sale November 30\n02d 16h 27m 18s\nuntil lifetime accounts go on sale\nExclusive One-Time Offer This Holiday Season\nSave $651 on lifetime access to memoryOS, the app that makes it easy to remember what’s important. New year, new you.\nBy popular demand, we’re releasing a limited number of Lifetime Accounts this holiday season. They were originally reserved for our Kickstarter backers.\nYours for $299 (valued at $950).\nOne payment, and memoryOS is yours for life.\nReserve My Account for $9\nPay a refundable $9 deposit today and get access right away. The remaining $290 is due on November 30.\nReserve with confidence.\nNo risk, no surprises.\n100% Refund Guaranteed\nChanged your mind? Get a full refund of your $9 deposit in the app or by request. No questions asked.\nTransparent Pricing\n$9 today and $290 on November 30. That’s $299 for lifetime access to memoryOS.\nSecure Payment\nAll payments are processed securely through Apple Pay, Google Pay, PayPal and Stripe.\nRes",
+      "textHash": "6ccda99e2390",
+      "dhash": "0111001100111011000101110001011100101011000110110010011000011110",
+      "h": 4755,
+      "prices": [
+        "$9",
+        "$29.99",
+        "$9.",
+        "$299",
+        "$950",
+        "$290",
+        "$651"
+      ]
+    }
+  ],
+  "features": {
+    "totalSteps": 37,
+    "stop": "paywall",
+    "emailStep": 32,
+    "paywallStep": 37,
+    "questions": 19,
+    "socialProof": 3,
+    "popups": 0,
+    "loader": true,
+    "prices": [
+      "$9",
+      "$29.99",
+      "$9.",
+      "$299",
+      "$950",
+      "$290",
+      "$651"
+    ],
+    "discount": null,
+    "timer": false,
+    "trial": false,
+    "moneyBack": true
+  }
+}

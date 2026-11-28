@@ -1,0 +1,79 @@
+[
+  {
+    "id": "imprint",
+    "active": 1000,
+    "newInWindow": 15,
+    "landings": 2,
+    "errors": 0
+  },
+  {
+    "id": "breeze",
+    "active": 28,
+    "newInWindow": 0,
+    "landings": 2,
+    "errors": 0
+  },
+  {
+    "id": "simply-piano",
+    "active": 820,
+    "newInWindow": 18,
+    "landings": 5,
+    "errors": 0
+  },
+  {
+    "id": "memoryos",
+    "active": 6,
+    "newInWindow": 8,
+    "landings": 3,
+    "errors": 0
+  },
+  {
+    "id": "chillio",
+    "active": 25,
+    "newInWindow": 1,
+    "landings": 1,
+    "errors": 0
+  },
+  {
+    "id": "learna",
+    "active": 662,
+    "newInWindow": 49,
+    "landings": 5,
+    "errors": 0
+  },
+  {
+    "id": "copymind",
+    "active": 0,
+    "newInWindow": 0,
+    "landings": 0,
+    "errors": 0
+  },
+  {
+    "id": "simply-sing",
+    "active": 78,
+    "newInWindow": 0,
+    "landings": 1,
+    "errors": 0
+  },
+  {
+    "id": "yousician",
+    "active": 32,
+    "newInWindow": 27,
+    "landings": 3,
+    "errors": 0
+  },
+  {
+    "id": "smartyme",
+    "active": 245,
+    "newInWindow": 25,
+    "landings": 2,
+    "errors": 0
+  },
+  {
+    "id": "simply-draw",
+    "active": 6,
+    "newInWindow": 0,
+    "landings": 1,
+    "errors": 0
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "chillio",
+  "name": "Chillio",
+  "geo": "US",
+  "skillsta": false,
+  "storeOnly": false,
+  "funnels": [
+    {
+      "key": "quiz.get-chillio.app/qs/cleaning-game",
+      "dir": "funnels/chillio/32c02a42bd3b",
+      "stop": "stuck+paywall_direct",
+      "steps": 38,
+      "why": "ad",
+      "ads": 29
+    }
+  ]
+}
