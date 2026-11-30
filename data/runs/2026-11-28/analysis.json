@@ -1,0 +1,704 @@
+{
+ "headline": "Vocal 2.0 traffic and purchases halved (quiz starts 47,879 → 25,829, purchases 47 → 23) while Scanner purchases rose to 68; Simply Piano raised prices ~9%, Learna switched its $1 trial to $9.99/week, and Breeze dropped its Black Friday banner as Yousician deepened its deal to −78%.",
+ "what_changed": {
+  "imprint": "No web funnel captured. Ads: 1,000 active (+80), 15 new.",
+  "breeze": "Black Friday banner and badge removed from the paywall (amounts unchanged: $1/$2/$10/$17.34); quiz now opens with gender, name question reworded to “what do your friends call you?”, breathing pause redesigned.",
+  "simply-piano": "Prices up about 9%: Family $18.99/mo ($227.90/year, was $209.90), Individual $15.41/mo ($184.90/year, was $169.90); 7-day free trial unchanged. New ad link join-piano.hellosimply.com/bundle-quiz (12 ads), first capture: 20 steps to a paywall with $1, $168 and $243 among the prices and a money-back guarantee. Ads: 820 active (+290), 18 new.",
+  "memoryos": "“Early adopters” claim raised to 1,000,000 (quiz and paywall); email screen got a marketing opt-in checkbox plus a new “Do you want emails…?” question. Plans unchanged. New ad link start.memoryos.com/hp?mos_cfg=newtexts2 (4 ads), first capture: 37 steps to a paywall with a money-back guarantee.",
+  "chillio": "cleaning-game rebuilt around a cat mascot “Chi”: the Harvard/Stanford/Cambridge screen is replaced by “Chi turns cleaning into a game”, plus a new “Chi picks your next step” screen. Paywall prices unchanged. house-ai ad link removed.",
+  "learna": "$1 7-day trial now renews at $9.99/week (was $19.99/month); 3- and 6-month plans up to $16.66 and $15.00 per month. The main onboarding link now ends on this same paywall. Ads: 662 active (+210), 49 new.",
+  "copymind": "No changes (first screen rendered this time; paywall same).",
+  "simply-sing": "No changes (answer order only); walk still stops at the voice test.",
+  "yousician": "Black Friday page went from −65% ($28.91 for 12 months) to −78% ($89.90 for 12 months, renews at $159.99); its post-sign-up paywall now shows the regular $159.99/year ($13.33/month) instead of $39.99. Homepage paywall unchanged. 27 new ads.",
+  "smartyme": "Games framing dropped again: headline now “Become fluent in small talk”, the “learned through games?” question and the play screen are gone, and the goal list grew to 15 options. Ads: 245 active (+92), 25 new.",
+  "simply-draw": "Paywall button now says “Start my free trial” (was “Try for $0.00”); prices unchanged ($120.00/year or $14.99/month).",
+  "skillsta-vocal-2": "No screen changes. After the email code our test still lands back on the quiz start.",
+  "skillsta-vocal-scanner": "No changes: paywall still $0.99 for 3 days, then $42.99 every 4 weeks.",
+  "skillsta-drawing": "No screen changes. After the email code our test still lands back on the quiz start."
+ },
+ "screens": [
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 1,
+   "title": "Gender question moved to the first screen",
+   "notes": [
+    "Gender and age questions swapped places: the quiz now opens with “What is your gender identity?”, and the age question is screen 2."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 2,
+   "title": "Age question moved to screen 2",
+   "notes": [
+    "Same four age options as before; the legal footer is no longer shown on this screen."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 11,
+   "title": "Breathing pause redesigned",
+   "notes": [
+    "“Let’s take a moment / Take one slow breath before we continue” is replaced by a larger cloud illustration with the headline “Breathe out”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 11,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 29,
+   "title": "Name question reworded",
+   "notes": [
+    "“Hey there, what should we call you?” now reads “One last thing, what do your friends call you?” with a new line “We’ll use this to personalize your results.”",
+    "Placeholder changed from “Enter your name” to “My name is…”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 29,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 37,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 39,
+   "title": "Black Friday offer removed from the paywall",
+   "notes": [
+    "The “Early Black Friday offer” bar and the “Black Friday special” badge on the $1 option are gone.",
+    "Headline changed from “Alex, see your full Childhood experiences results” to “Alex, see your Childhood Experiences test results”.",
+    "Amounts unchanged: $1, $2, $10, $17.34."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 39,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 1,
+   "title": "Gender question moved to the first screen",
+   "notes": [
+    "Gender and age questions swapped places: the quiz now opens with “What is your gender identity?”, and the age question is screen 2."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 2,
+   "title": "Age question moved to screen 2",
+   "notes": [
+    "Same four age options as before; the legal footer is no longer shown on this screen."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 11,
+   "title": "Breathing pause redesigned",
+   "notes": [
+    "“Let’s take a moment / Take one slow breath before we continue” is replaced by a larger cloud illustration with the headline “Breathe out”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 11,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 29,
+   "title": "Name question reworded",
+   "notes": [
+    "“Hey there, what should we call you?” now reads “One last thing, what do your friends call you?” with a new line “We’ll use this to personalize your results.”",
+    "Placeholder changed from “Enter your name” to “My name is…”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 29,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 37,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 39,
+   "title": "Black Friday offer removed from the paywall",
+   "notes": [
+    "The “Early Black Friday offer” bar and the “Black Friday special” badge on the $1 option are gone.",
+    "Headline changed from “Alex, see your full Childhood experiences results” to “Alex, see your Childhood Experiences test results”.",
+    "Amounts unchanged: $1, $2, $10, $17.34."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/childhood",
+   "n": 39,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 1,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 8,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 16,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 22,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 26,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 31,
+   "title": "Plan prices went up",
+   "notes": [
+    "Family: $17.49/mo ($209.90 billed annually) last run, now $18.99/mo ($227.90).",
+    "Individual: $14.16/mo ($169.90) last run, now $15.41/mo ($184.90).",
+    "Still a 7-day free trial, “Save 50%” / “Save 43%” badges and the 50% discount timer."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 1,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 16,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 20,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 25,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 27,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 32,
+   "title": "Plan prices went up",
+   "notes": [
+    "Family: $17.49/mo ($209.90 billed annually) last run, now $18.99/mo ($227.90).",
+    "Individual: $14.16/mo ($169.90) last run, now $15.41/mo ($184.90).",
+    "Still a 7-day free trial, “Save 50%” / “Save 43%” badges and the 50% discount timer."
+   ]
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 22,
+   "title": "Social proof number raised to 1,000,000",
+   "notes": [
+    "“Get ready to join 100,000 early adopters” now says 1,000,000."
+   ]
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 32,
+   "title": "Marketing opt-in checkbox added to the email screen",
+   "notes": [
+    "New unchecked box under the email field: “I’d like to receive memory techniques by Jonas, app news and exclusive offers via email.”"
+   ]
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 33,
+   "title": "New email opt-in question after the email step",
+   "notes": [
+    "“Do you want emails with memory techniques, app news and special offers?” with “Yes, I’m in” and “I don’t want to receive tips or updates”."
+   ]
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 36,
+   "title": "Paywall social proof raised to 1,000,000",
+   "notes": [
+    "“join over 500,000 Early Adopters” now reads “join over 1,000,000 Early Adopters”.",
+    "Plans unchanged: 12 weeks $36.99 (then $99.99), 4 weeks $15.19, 24 weeks $59.99."
+   ]
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 36,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 5,
+   "title": "Cat mascot “Chi” replaces the family illustration",
+   "notes": [
+    "The goal confirmation now shows an orange cat and reads “Chi will help you manage your household on autopilot” (was “We’ll help you”)."
+   ]
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 13,
+   "title": "Question reworded",
+   "notes": [
+    "“Do you want to make your cleaning easier and more fun?” is now “Do you want to make cleaning easier and more fun?”; answers unchanged."
+   ]
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 14,
+   "title": "University logos replaced by a game explainer",
+   "notes": [
+    "The “built on evidence-based productivity methods” screen with Harvard, Stanford and Cambridge logos is gone.",
+    "New screen: “Here’s how Chi turns cleaning into a game. One 10-minute task a day. Finish it, earn points, let Chi do the deciding.”"
+   ]
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 22,
+   "title": "New screen: Chi picks your next step",
+   "notes": [
+    "“You don’t have to figure it all alone anymore. Chi picks your next step every day, so the list stops living in your head.”"
+   ]
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 26,
+   "title": "Loader now features the cat",
+   "notes": [
+    "“Chi is building a daily routine you’ll actually enjoy” with a cat illustration (was “Chillio is building…” with a woman vacuuming)."
+   ]
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 5,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 13,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 14,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 25,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4",
+   "n": 31,
+   "title": "Trial now renews weekly; longer plans cost more",
+   "notes": [
+    "$1 for a 7-day trial, then $9.99 every week (last run: then $19.99 every month).",
+    "3 Months Plan $16.66/mo (was $11.66), 6 Months Plan $15.00/mo (was $10.00), both “SAVE 60%”."
+   ]
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4",
+   "n": 28,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 37,
+   "title": "Main funnel now shows the $1 trial paywall",
+   "notes": [
+    "Last run this link showed 1 week $10 / 1 month $30 / 1 year $100; now it ends on the same paywall as the onboarding-x5j8n9p2k7m4 link.",
+    "$1 for a 7-day trial, then $9.99 every week (last run: then $19.99 every month).",
+    "3 Months Plan $16.66/mo (was $11.66), 6 Months Plan $15.00/mo (was $10.00), both “SAVE 60%”."
+   ]
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 37,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 1,
+   "title": "First screen rendered in our capture",
+   "notes": [
+    "The start screen (“Make the right decisions on time”, Male / Female buttons) was blank last run; content looks the same as earlier captures."
+   ]
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 36,
+   "title": "Paywall unchanged",
+   "notes": [
+    "Same plans: 1 week €9.99, 4 weeks €19.99 (was €39.99), 12 weeks €39.99 (was €79.99); only the timer differs."
+   ]
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 36,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 37,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-sing",
+   "funnel": "join-sing.hellosimply.com/start",
+   "n": 3,
+   "ignore": true
+  },
+  {
+   "app": "simply-sing",
+   "funnel": "join-sing.hellosimply.com/start",
+   "n": 5,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/black-friday/guitar",
+   "n": 1,
+   "title": "Black Friday deal deepened to −78%",
+   "notes": [
+    "Headline “−65%” is now “−78%”.",
+    "12 months: $28.91 (from $83.88, renews at $39.99) last run, now $89.90 (from $359.88, renews at $159.99)."
+   ]
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/black-friday/guitar",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/black-friday/guitar",
+   "n": 10,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/black-friday/guitar",
+   "n": 10,
+   "title": "Black Friday paywall now shows the regular yearly price",
+   "notes": [
+    "7-day free trial, then Yearly plan $13.33/month ($159.99/year); last run this link showed $3.33/month ($39.99/year)."
+   ]
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/",
+   "n": 9,
+   "ignore": true
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 1,
+   "title": "Games headline dropped",
+   "notes": [
+    "“Master the art of small talk with engaging games!” is now “Become fluent in small talk”."
+   ]
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 3,
+   "title": "Social proof no longer mentions playing",
+   "notes": [
+    "Text changed from “…building real speaking skills by playing…without the boredom!” to “…already improving their public speaking skills with us — but this journey is all about you!”."
+   ]
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 4,
+   "title": "Goal list expanded to 15 options",
+   "notes": [
+    "“What do you want to get better at?” now shows 15 chips (e.g. Effective communication, Public speaking, Conflict resolution, Negotiation techniques) instead of 5 list rows."
+   ]
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 7,
+   "title": "“Game-like practice” removed from copy",
+   "notes": [
+    "The paragraph no longer ends with “short, game-like practice that fits into real life”."
+   ]
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 9,
+   "ignore": true
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 4,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "smartyme",
+   "funnel": "start.smartymeapp.com/quiz",
+   "n": 5,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-draw",
+   "funnel": "join-draw.hellosimply.com/start?flow=baw",
+   "n": 3,
+   "title": "Button text changed",
+   "notes": [
+    "“TRY FOR $0.00” is now “START MY FREE TRIAL”. Prices unchanged: $10.00/mo billed $120.00 yearly, or $14.99/mo."
+   ]
+  }
+ ],
+ "amplitude": [
+  {
+   "funnel": "Vocal 2.0",
+   "topic": "vocal",
+   "period": "14–27 Nov",
+   "prev_period": "31 Oct – 13 Nov",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 25829,
+     "prev_n": 47879
+    },
+    {
+     "label": "Loader",
+     "n": 3920,
+     "prev_n": 7289
+    },
+    {
+     "label": "Email",
+     "n": 488,
+     "prev_n": 1089
+    },
+    {
+     "label": "Paywall",
+     "n": 118,
+     "prev_n": 302
+    },
+    {
+     "label": "Purchase",
+     "n": 23,
+     "prev_n": 47
+    }
+   ]
+  },
+  {
+   "funnel": "Vocal Scanner",
+   "topic": "vocal",
+   "period": "14–27 Nov",
+   "prev_period": "31 Oct – 13 Nov",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 54713,
+     "prev_n": 44369
+    },
+    {
+     "label": "Loader",
+     "n": 5548,
+     "prev_n": 4297
+    },
+    {
+     "label": "Email",
+     "n": 1218,
+     "prev_n": 871
+    },
+    {
+     "label": "Paywall",
+     "n": 1203,
+     "prev_n": 859
+    },
+    {
+     "label": "Purchase",
+     "n": 68,
+     "prev_n": 47
+    }
+   ]
+  },
+  {
+   "funnel": "Drawing",
+   "topic": "drawing",
+   "period": "14–27 Nov",
+   "prev_period": "31 Oct – 13 Nov",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 12407,
+     "prev_n": 15558
+    },
+    {
+     "label": "Loader",
+     "n": 2050,
+     "prev_n": 2547
+    },
+    {
+     "label": "Email",
+     "n": 207,
+     "prev_n": 282
+    },
+    {
+     "label": "Paywall",
+     "n": 39,
+     "prev_n": 69
+    },
+    {
+     "label": "Purchase",
+     "n": 7,
+     "prev_n": 10
+    }
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Fix where Vocal 2.0 and Drawing go after the email code.",
+   "detail": "Our test again landed back on the quiz start after the email code. Email → Paywall is 24% in Vocal 2.0 (118 of 488) and 19% in Drawing (39 of 207) against 99% in the Scanner (1,203 of 1,218). Vocal 2.0 quiz starts also fell from 47,879 to 25,829 and purchases from 47 to 23.",
+   "seen_in": "Skillsta test walk + Amplitude"
+  },
+  {
+   "title": "Test a weekly renewal after the Scanner $0.99 trial.",
+   "detail": "Learna moved its $1 7-day trial from $19.99/month to $9.99/week and now uses it on both ad links. A lower-looking weekly price after the trial could move Scanner Paywall → Purchase, which is 5.7% (68 of 1,203).",
+   "seen_in": "Learna paywall"
+  },
+  {
+   "title": "Fix the walker for 4 funnels that stopped with “stuck”.",
+   "detail": "Simply Sing welcome?campaign_type=web_to_app (stuck at screen 1), Simply Sing /start (stuck at screen 7, the voice test), SmartyMe start.smartymeapp.com/quiz (stuck at screen 10) and Chillio qs/cleaning-game (stop reason “stuck+paywall_direct” at screen 38). The two Simply Sing links and SmartyMe never reached email or a paywall.",
+   "seen_in": "Run 2026-11-28 walk"
+  }
+ ]
+}
