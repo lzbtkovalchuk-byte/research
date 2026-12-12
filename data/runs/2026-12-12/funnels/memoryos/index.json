@@ -1,0 +1,25 @@
+{
+  "id": "memoryos",
+  "name": "MemoryOS",
+  "geo": "US",
+  "skillsta": false,
+  "storeOnly": false,
+  "funnels": [
+    {
+      "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+      "dir": "funnels/memoryos/be51741c2652",
+      "stop": "stuck",
+      "steps": 32,
+      "why": "ad",
+      "ads": 3
+    },
+    {
+      "key": "start.memoryos.com/new-h2?thm=light",
+      "dir": "funnels/memoryos/7488926e110a",
+      "stop": "paywall",
+      "steps": 35,
+      "why": "ad",
+      "ads": 2
+    }
+  ]
+}

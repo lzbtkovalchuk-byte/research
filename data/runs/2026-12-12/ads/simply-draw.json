@@ -1,0 +1,24 @@
+{
+  "id": "simply-draw",
+  "name": "Simply Draw",
+  "geo": "US",
+  "collected": "2026-12-12",
+  "windowStart": "2026-11-28",
+  "sources": [
+    {
+      "type": "page",
+      "value": "103572289088360",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&search_type=page&view_all_page_id=103572289088360",
+      "results": null,
+      "parsed": 0,
+      "kept": 0
+    }
+  ],
+  "ads": [],
+  "landing": {},
+  "pageIds": {},
+  "activeEstimate": 0,
+  "parsedCreatives": 0,
+  "newInWindow": 0,
+  "newCreativesInWindow": 0
+}

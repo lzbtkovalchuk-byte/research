@@ -1,0 +1,52 @@
+{
+  "url": "https://start.smartymeapp.com/quiz",
+  "key": "start.smartymeapp.com/quiz",
+  "why": "ad",
+  "ads": 172,
+  "adShot": "smartyme-5353a564ba54.webp",
+  "adId": "2170611433826643",
+  "dir": "funnels/smartyme/5353a564ba54",
+  "stop": "stuck",
+  "proxied": true,
+  "email": "yelyzavetabazyla+fw2612121802smartyme1@gmail.com",
+  "emailNote": null,
+  "signedUp": null,
+  "restartUrl": null,
+  "finalUrl": "https://start.smartymeapp.com/get-plan",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://start.smartymeapp.com/quiz",
+      "path": "/quiz",
+      "title": "BECOME FLUENT IN SMALL TALK",
+      "kind": "question",
+      "text": "BECOME FLUENT IN \nSMALL TALK\nGet your personal communication plan\nHow do you identify?\nBy continuing, you confirm and guarantee that you have read, understood, and agreed to our Terms of Use and Privacy Policy.\nKinyra, 1 KINYRAS TOWER, 3rd floor, Flat/Office 301 Agios Andreas, 1102, Nicosia, Cyprus",
+      "textHash": "c8c71e1cac88",
+      "dhash": "1110100011100000110111001100111010101010000100000000100000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": ""
+      }
+    }
+  ],
+  "features": {
+    "totalSteps": 1,
+    "stop": "stuck",
+    "emailStep": null,
+    "paywallStep": null,
+    "questions": 1,
+    "socialProof": 0,
+    "popups": 0,
+    "loader": false,
+    "prices": [],
+    "discount": null,
+    "timer": false,
+    "trial": false,
+    "moneyBack": false
+  }
+}

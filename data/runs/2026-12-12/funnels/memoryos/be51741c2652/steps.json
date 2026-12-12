@@ -1,0 +1,581 @@
+{
+  "url": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+  "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+  "why": "ad",
+  "ads": 3,
+  "adShot": "memoryos-be51741c2652.webp",
+  "adId": "1953108715667476",
+  "dir": "funnels/memoryos/be51741c2652",
+  "stop": "stuck",
+  "proxied": true,
+  "email": "yelyzavetabazyla+fw2612121802memoryos1@gmail.com",
+  "emailNote": null,
+  "signedUp": null,
+  "restartUrl": null,
+  "finalUrl": "https://start.memoryos.com/hp?gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjI1OjMwLjA3MVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJyZXNlcnZlIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5IiwiaG9saWRheV9wcm9tbyI6eyJocCI6eyJwcm9kdWN0X3Njb3BlIjoiZGlzY291bnQiLCJkZWNsaW5lZCI6ZmFsc2V9fX0%3D",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://start.memoryos.com/new-h2?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOmZhbHNlLCJsYXN0VHJhY2tlZFZhbHVlcyI6eyJjaWQiOm51bGwsImVtYWlsIjpudWxsLCJuYW1lIjpudWxsfX0sInBheW1lbnRfYmFja19wYXRoIjoicGxhbiIsImRldmljZV9pZCI6IjA0MzdjNjZkLTFjMTMtNDQxOC05YWZhLWViMzYzOTk3OTc0OSJ9&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2",
+      "title": "¿Olvidas nombres y detalles aunque eres capaz?",
+      "kind": "info",
+      "text": "¿Olvidas nombres y detalles aunque eres capaz?\nLos olvidos son comunes y frustrantes\n– pero son reversibles\nA la mayoría de la gente le pasa\nPreparando tu análisis de memoria\n64%",
+      "textHash": "74db63109259",
+      "dhash": "0011011100001111010011010000111000101111001001110000110100001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Preparando tu análisis de memoria"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/1?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsImFuYWx5dGljc190cmFja2VkIjp7ImV2ZW50c1RyYWNrZWQiOmZhbHNlLCJsYXN0VHJhY2tlZFZhbHVlcyI6eyJjaWQiOm51bGwsImVtYWlsIjpudWxsLCJuYW1lIjpudWxsfX0sInBheW1lbnRfYmFja19wYXRoIjoicGxhbiIsImRldmljZV9pZCI6IjA0MzdjNjZkLTFjMTMtNDQxOC05YWZhLWViMzYzOTk3OTc0OSJ9&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/1",
+      "title": "Tu rango de edad",
+      "kind": "question",
+      "text": "PERFIL\nTu rango de edad\nCompara tus resultados con los de otras personas de tu edad\n☀️ 65+\n💼 55 - 64\n📊️ 45 - 54\n⚡️ 35 - 44\n🧠 25 - 34\n🎓️ 18 - 24",
+      "textHash": "023cb0c9bbb3",
+      "dhash": "0100110000001011000101110110000101100001011000010110000110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "☀️ 65+"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/2?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InBsYW4iLCJkZXZpY2VfaWQiOiIwNDM3YzY2ZC0xYzEzLTQ0MTgtOWFmYS1lYjM2Mzk5Nzk3NDkifQ%3D%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/2",
+      "title": "La app n.º 1 en Kickstarter",
+      "kind": "info",
+      "text": "La app n.º 1 en Kickstarter\nPOR EL CAMPEÓN MUNDIAL DE MEMORIA\n“memoryOS está a años luz de los demás en el ámbito de la memoria”\nGoogle Brands Accelerator\nLA APP Y SU FUNDADOR, DESTACADOS EN\nContinuar",
+      "textHash": "7ba7a96cfc2c",
+      "dhash": "0000110100100001010111010010100100010111010011110110100110010000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/3?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InBsYW4iLCJkZXZpY2VfaWQiOiIwNDM3YzY2ZC0xYzEzLTQ0MTgtOWFmYS1lYjM2Mzk5Nzk3NDkifQ%3D%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/3",
+      "title": "Selecciona tu género",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\nSelecciona tu género\n👨 Hombre\n👩 Mujer\n🤐 Prefiero no decirlo",
+      "textHash": "b5d18c3ed9a0",
+      "dhash": "0100110000110011011000110111100100010001100000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👨 Hombre"
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/4?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJhbmFseXRpY3NfdHJhY2tlZCI6eyJldmVudHNUcmFja2VkIjpmYWxzZSwibGFzdFRyYWNrZWRWYWx1ZXMiOnsiY2lkIjpudWxsLCJlbWFpbCI6bnVsbCwibmFtZSI6bnVsbH19LCJwYXltZW50X2JhY2tfcGF0aCI6InBsYW4iLCJkZXZpY2VfaWQiOiIwNDM3YzY2ZC0xYzEzLTQ0MTgtOWFmYS1lYjM2Mzk5Nzk3NDkifQ%3D%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/4",
+      "title": "¿Para qué usarías una memoria excepcional?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿Para qué usarías una memoria excepcional?\n🧠 Desarrollo personal\n👩‍💻 Crecimiento profesional\n📚 Éxito académico\n🤝 Mejores relaciones sociales\n🧓 Salud y envejecimiento",
+      "textHash": "9149d637ad10",
+      "dhash": "0100110000100011000110110101110101011101010011011000000000001000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧠 Desarrollo personal"
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/5?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/5",
+      "title": "¡Nos alegra que estés aquí!",
+      "kind": "info",
+      "text": "Atrás\nPERFIL\n¡Nos alegra que estés aquí!\nTe ayudaremos a adquirir la habilidad de recordar para toda la vida. Primero, personalicemos tu plan.\nContinuar",
+      "textHash": "7de4e1396687",
+      "dhash": "0100110010001011000011110000111000011001000011110100100110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/6?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/6",
+      "title": "¿Con qué frecuencia olvidas información importante?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿Con qué frecuencia olvidas información importante?\n😌 Rara vez\n🤔 A veces\n😅 A menudo\n😖 Siempre",
+      "textHash": "a8e9120e5736",
+      "dhash": "0100110000000011011000010110100101100001010000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😌 Rara vez"
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/7?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/7",
+      "title": "Tener mala memoria no es tu culpa",
+      "kind": "info",
+      "text": "Atrás\nPERFIL\nTener mala memoria no es tu culpa\nEl 50% de lo que intentamos aprender se olvida después de la primera hora, y más del 90% después de la primera semana. ¡Pero no te preocupes! Tenemos una herramienta poderosa que te ayudará a resolver este problema.\nContinuar",
+      "textHash": "7deced5c8757",
+      "dhash": "0100110000101011000011110001111101001101010011110000111101001001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 9,
+      "file": "09.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/8?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/8",
+      "title": "¿Qué olvidos te frustran más?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿Qué olvidos te frustran más?\n🤓 Nombres\n📅 Fechas y cumpleaños\n💯 Números y contraseñas\n✅ Rutinas diarias y listas de tareas\n📚 Conocimientos y datos aprendidos\n🌍 Vocabulario de idiomas\nContinuar",
+      "textHash": "8973f6bb2d1e",
+      "dhash": "0100110101110101010010010100110101000111011011010000000100000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🤓 Nombres",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 10,
+      "file": "10.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/9?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/9",
+      "title": "¡No te preocupes! Estamos aquí para ayudarte.",
+      "kind": "info",
+      "text": "Atrás\nPERFIL\n¡No te preocupes! Estamos aquí para ayudarte.\n¡Con memoryOS podrás recordar fácilmente toda la información importante!\nContinuar",
+      "textHash": "ddb3e264e056",
+      "dhash": "0100110000101011001011110001011000010011000011110100110110110000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 11,
+      "file": "11.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/10?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/10",
+      "title": "¿Olvidas los nombres justo después de que te presentan a alguien?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿Olvidas los nombres justo después de que te presentan a alguien?\n😬 A menudo los olvido enseguida\n🤔 A veces sí, a veces no\n😊 Normalmente los recuerdo bien",
+      "textHash": "f5f8b4ea1dde",
+      "dhash": "0100111001100101010011110111111101000111100000000000010000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🤔 A veces sí, a veces no"
+      }
+    },
+    {
+      "n": 12,
+      "file": "12.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/11?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/11",
+      "title": "Recordarás los nombres fácilmente",
+      "kind": "info",
+      "text": "Atrás\nPERFIL\nRecordarás los nombres fácilmente\n¡Con nuestras técnicas gamificadas de “Nombres y caras”, recordarás sin esfuerzo el nombre de las personas!\nContinuar",
+      "textHash": "164082e479be",
+      "dhash": "0100111001110001100001111000111001001101000011110100110110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 13,
+      "file": "13.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/12?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/12",
+      "title": "¿El deterioro de la memoria relacionado con la edad o la demencia es una preocupación para ti o para tus seres queridos?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿El deterioro de la memoria relacionado con la edad o la demencia es una preocupación para ti o para tus seres queridos?\n😟 Sí, es una preocupación importante\n🤔 Lo tengo presente\n😌 No, por ahora no me preocupa",
+      "textHash": "13dbb6df4a83",
+      "dhash": "0100110000101011000011110100111101011111010001110000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😟 Sí, es una preocupación importante"
+      }
+    },
+    {
+      "n": 14,
+      "file": "14.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/13?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/13",
+      "title": "¿Te cuesta recordar historias familiares?",
+      "kind": "question",
+      "text": "Atrás\nPERFIL\n¿Te cuesta recordar historias familiares?\n😔 Sí, tengo que esforzarme mucho\n😐 A veces me cuesta\n🙂 No, me sale de forma natural",
+      "textHash": "b223d933e440",
+      "dhash": "0100110000001101010011110101111100000101000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😔 Sí, tengo que esforzarme mucho"
+      }
+    },
+    {
+      "n": 15,
+      "file": "15.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/14?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/14",
+      "title": "Todos queremos recordar los momentos felices con nuestros seres queridos",
+      "kind": "info",
+      "text": "Atrás\nPERFIL\nTodos queremos recordar los momentos felices con nuestros seres queridos\nCon memoryOS, podrás revivir aún más esos recuerdos tan valiosos.\nContinuar",
+      "textHash": "d071454f5233",
+      "dhash": "0100110110001110000001110010011100000011001010110100110110100000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 16,
+      "file": "16.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/15?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/15",
+      "title": "¿Qué habilidades de memoria te gustaría adquirir?",
+      "kind": "question",
+      "text": "Atrás\nPERSONALIDAD\n¿Qué habilidades de memoria te gustaría adquirir?\n🧑‍🤝‍🧑 Recordar nombres y caras\n📚 Datos e información\n🔑 Contraseñas y códigos\n📅 Fechas, tareas y eventos\n🌍 Vocabulario de idiomas\nContinuar",
+      "textHash": "2c931ef6ad1f",
+      "dhash": "0100110000010111000111010101110101101101010011010000000100000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧑‍🤝‍🧑 Recordar nombres y caras",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 17,
+      "file": "17.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/16?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/16",
+      "title": "¿Cuántos idiomas hablas?",
+      "kind": "question",
+      "text": "Atrás\nPERSONALIDAD\n¿Cuántos idiomas hablas?\n1\n2\n3\n4+",
+      "textHash": "5ef29622208e",
+      "dhash": "0100110000101011010010010100000101000001000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "1"
+      }
+    },
+    {
+      "n": 18,
+      "file": "18.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/17?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/17",
+      "title": "¿Una mejor memoria ayudaría a tu carrera?",
+      "kind": "question",
+      "text": "Atrás\nPERSONALIDAD\n¿Una mejor memoria ayudaría a tu carrera?\n👍 Sí\n🤷 No lo sé",
+      "textHash": "271f92dbcc34",
+      "dhash": "0100110000001101010011010110000110000000010000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👍 Sí"
+      }
+    },
+    {
+      "n": 19,
+      "file": "19.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/18?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/18",
+      "title": "¿Relacionas el ejercicio regular del cerebro y la memoria con un mejor rendimiento en el trabajo?",
+      "kind": "question",
+      "text": "Atrás\nPERSONALIDAD\n¿Relacionas el ejercicio regular del cerebro y la memoria con un mejor rendimiento en el trabajo?\n🧠 Sí\n🤷 La verdad, no",
+      "textHash": "f2ab65d108d6",
+      "dhash": "0100111000100101000011110111000100110001000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧠 Sí"
+      }
+    },
+    {
+      "n": 20,
+      "file": "20.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/19?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/19",
+      "title": "¿A veces necesitas un pequeño empujón para seguir avanzando?",
+      "kind": "question",
+      "text": "Atrás\nPERSONALIDAD\n¿A veces necesitas un pequeño empujón para seguir avanzando?\n🤝 Sí\n🤷 La verdad, no",
+      "textHash": "4a80923230d0",
+      "dhash": "0100110000001011000011110111000100100100100000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🤝 Sí"
+      }
+    },
+    {
+      "n": 21,
+      "file": "21.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/20?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/20",
+      "title": "Un pequeño empujón de vez en cuando puede ser una gran motivación",
+      "kind": "info",
+      "text": "Atrás\nPERSONALIDAD\nUn pequeño empujón de vez en cuando puede ser una gran motivación\nLo tendremos en cuenta al crear tu plan de crecimiento.\nContinuar",
+      "textHash": "d9da2ee91bd5",
+      "dhash": "0100110001010011000111110000110000000101000011010100110110010000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 22,
+      "file": "22.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/21?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/21",
+      "title": "¡Estás en el lugar indicado!",
+      "kind": "info",
+      "text": "Atrás\nPERSONALIDAD\n¡Estás en el lugar indicado!\nPrepárate para unirte a 1 000 000 usuarios pioneros que, en promedio, logran un rápido aumento en la precisión de sus recuerdos (+79%) y en su velocidad para recordar (+57%)\nContinuar",
+      "textHash": "a7de65f3e03d",
+      "dhash": "0100110011000111000001110010011101001001000010110100110110010000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 23,
+      "file": "23.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/22?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/22",
+      "title": "¿Has oído hablar de la técnica del Palacio de la Memoria que usa Sherlock?",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\n¿Has oído hablar de la técnica del Palacio de la Memoria que usa Sherlock?\n🧐 Sí\n🤔 No lo sé",
+      "textHash": "4b6357031905",
+      "dhash": "0100110000001101010001110110100100000100000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧐 Sí"
+      }
+    },
+    {
+      "n": 24,
+      "file": "24.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/23?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/23",
+      "title": "¡Descubre cómo funciona!",
+      "kind": "info",
+      "text": "Atrás\nPREFERENCIAS\n¡Descubre cómo funciona!\nNuestra tecnología patentada de Palacio de la Memoria virtual, combinada con microlecciones al estilo Duolingo y técnicas de aprendizaje comprobadas, ayuda a las personas a superar la curva del olvido y a retener los conocimientos esenciales.\nContinuar",
+      "textHash": "ff75cc1e868a",
+      "dhash": "0100110000011111010011110011000101001011010011010000100100000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 25,
+      "file": "25.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/24?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/24",
+      "title": "¿Crees que cualquier persona puede desarrollar una gran memoria?",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\n¿Crees que cualquier persona puede desarrollar una gran memoria?\n💡 Sí\n🤔 No lo sé",
+      "textHash": "517e4f72f2c1",
+      "dhash": "0100111000001101010011010111000100001000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "💡 Sí"
+      }
+    },
+    {
+      "n": 26,
+      "file": "26.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/25?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/25",
+      "title": "Conoce al “hombre común” que perfeccionó su memoria",
+      "kind": "info",
+      "text": "Atrás\nPREFERENCIAS\nConoce al “hombre común” que perfeccionó su memoria\nAntes de cofundar memoryOS, Jonas von Essen pasó de tener dificultades para recordar a convertirse en una leyenda.\nBicampeón mundial de memoria\nGanó el programa “Jeopardy” en Suecia\nGanó “Who Wants to be a Millionaire”\nMemorizó los primeros 100 000 dígitos de pi\nContinuar",
+      "textHash": "367eedc99b46",
+      "dhash": "0100111011001100000011110000111100010111110101110100110100001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 27,
+      "file": "27.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/26?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/26",
+      "title": "¡Tú también puedes lograr grandes cosas!",
+      "kind": "info",
+      "text": "Atrás\nPREFERENCIAS\n¡Tú también puedes lograr grandes cosas!\nSolo haz que una sesión rápida de memoryOS forme parte de tu rutina diaria. Y no te preocupes: ¡es una experiencia muy agradable!\nContinuar",
+      "textHash": "1ec1230fbc17",
+      "dhash": "0100110110001110001010110010101100010111000100110100110100000001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 28,
+      "file": "28.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/27?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/27",
+      "title": "¿Qué tipo de aprendizaje prefieres?",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\n¿Qué tipo de aprendizaje prefieres?\n🖼️ Visual - videos, imágenes\n🎧 Auditivo - podcasts, conferencias\n📚 Lectura - libros, artículos\n🛠️ Kinestésico - actividades prácticas\n🎨 Combino varios tipos de aprendizaje",
+      "textHash": "f4fce05b4182",
+      "dhash": "0100111000001111010011110100110101101111010000111000000000000010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🖼️ Visual - videos, imágenes"
+      }
+    },
+    {
+      "n": 29,
+      "file": "29.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/28?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/28",
+      "title": "¿Qué te motiva a mantener una rutina para mejorar tu memoria?",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\n¿Qué te motiva a mantener una rutina para mejorar tu memoria?\n📈 Ver un progreso tangible\n🎮 Elementos gamificados (puntos, recompensas)\n🤝 El apoyo de amigos o de una comunidad\n🌱 La satisfacción y el crecimiento personal\n🎨 Una combinación de motivaciones",
+      "textHash": "4085d56ff4fe",
+      "dhash": "0100111001010001010111010111111100010001010101111000000000010010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "📈 Ver un progreso tangible"
+      }
+    },
+    {
+      "n": 30,
+      "file": "30.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/29?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/29",
+      "title": "¿Te animas a emprender un viaje para mejorar tu memoria?",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\n¿Te animas a emprender un viaje para mejorar tu memoria?\n🚀 ¡Claro que sí, empecemos!\n🤔 Tengo curiosidad por probar",
+      "textHash": "2dbd38c1457c",
+      "dhash": "0100111000101011011011010100110110000000000001000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🚀 ¡Claro que sí, empecemos!"
+      }
+    },
+    {
+      "n": 31,
+      "file": "31.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/30?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/30",
+      "title": "Fija tu compromiso diario para crear un hábito y mantener la motivación",
+      "kind": "question",
+      "text": "Atrás\nPREFERENCIAS\nFija tu compromiso diario para crear un hábito y mantener la motivación\n🌱 5 min / día - Sentar las bases\n🌟 10 min / día - Mejorar habilidades\n🎯 15 min / día - Ampliar conocimientos\n🏆 20 min / día - Alcanzar la maestría",
+      "textHash": "c9c736b1334a",
+      "dhash": "0100111101011011010011010110011101001011000000010000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🌱 5 min / día - Sentar las bases"
+      }
+    },
+    {
+      "n": 32,
+      "file": "32.webp",
+      "url": "https://start.memoryos.com/new-h2/quiz/32?mos_cfg=spanish&gbv=eyJnYl92YWx1ZSI6Miwic2F2ZWRfYXQiOiIyMDI2LTEyLTEyVDE4OjEyOjU5LjMzNVoifQ%3D%3D&u=eyJjaWQiOiJhZjJlNDI0NTk2YWY4NzIyZDU5MSIsImdjaWQiOiI1NzgwODA1NTAuMTc5NzA5OTE3OCIsInVzZXJfYWdlX3JhbmdlIjoiNTUiLCJ1c2VyX2dlbmRlciI6Im1hbGUiLCJ1c2VyX2dvYWwiOiJEZXNhcnJvbGxvIHBlcnNvbmFsIiwiYW5hbHl0aWNzX3RyYWNrZWQiOnsiZXZlbnRzVHJhY2tlZCI6ZmFsc2UsImxhc3RUcmFja2VkVmFsdWVzIjp7ImNpZCI6bnVsbCwiZW1haWwiOm51bGwsIm5hbWUiOm51bGx9fSwicGF5bWVudF9iYWNrX3BhdGgiOiJwbGFuIiwiZGV2aWNlX2lkIjoiMDQzN2M2NmQtMWMxMy00NDE4LTlhZmEtZWIzNjM5OTc5NzQ5In0%3D&ds=ZmFsc2U%3D&tpd=eyJ0cFByb2R1Y3RUaXRsZSI6IjEyIHNlbWFuYXMgUGxhbiBFeHBlcnRvIn0%3D",
+      "path": "/new-h2/quiz/32",
+      "title": "Ingresa tu correo electrónico para obtener tu plan memoryOS",
+      "kind": "email",
+      "text": "Ingresa tu correo electrónico para obtener tu plan memoryOS\n🔐 Respetamos tu privacidad y nos comprometemos a proteger tus datos personales.\nContinuar\nAl continuar, confirmas que has leído y aceptas nuestros Términos y Condiciones & Política de Privacidad",
+      "textHash": "7b776daa9988",
+      "dhash": "0000111100001111010011010011100100000011000000100000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "email": "yelyzavetabazyla+fw2612121802memoryos1@gmail.com"
+      }
+    }
+  ],
+  "features": {
+    "totalSteps": 32,
+    "stop": "stuck",
+    "emailStep": 32,
+    "paywallStep": null,
+    "questions": 19,
+    "socialProof": 0,
+    "popups": 0,
+    "loader": false,
+    "prices": [],
+    "discount": null,
+    "timer": false,
+    "trial": false,
+    "moneyBack": false
+  }
+}

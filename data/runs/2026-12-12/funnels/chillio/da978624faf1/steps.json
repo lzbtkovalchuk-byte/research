@@ -1,0 +1,655 @@
+{
+  "url": "http://quiz.get-chillio.app/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign={{campaign.name}}&utm_content={{adset.name}}&utm_ad={{ad.name}}&utm_id={{campaign.id}}&utm_term={{adset.id}}&ad_id={{ad.id}}",
+  "key": "quiz.get-chillio.app/qs/cleaning-game-es",
+  "why": "ad",
+  "ads": 2,
+  "adShot": "chillio-da978624faf1.webp",
+  "adId": "2047840352551732",
+  "dir": "funnels/chillio/da978624faf1",
+  "stop": "timeout",
+  "proxied": true,
+  "email": "yelyzavetabazyla+fw2612121802chillio11@gmail.com",
+  "emailNote": null,
+  "signedUp": null,
+  "restartUrl": null,
+  "finalUrl": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#scratch_card_cleaning_game",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es#profile",
+      "path": "/qs/cleaning-game-es",
+      "title": "Convierte tu limpieza en un juego",
+      "kind": "question",
+      "text": "Convierte tu limpieza\nen un juego\nSegún tu perfil y tus detonantes\n⏳ Test de 3 minutos\nHombre\nMujer\nOtro\nAl continuar, acepto los Términos de uso, Política de privacidad y la Política de reembolso.",
+      "textHash": "a71055a7add4",
+      "dhash": "1111000011101000110011001100111010101010000000011000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Hombre"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#age",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cuántos años tienes?",
+      "kind": "question",
+      "text": "¿Cuántos años tienes?\nTus respuestas nos ayudarán a crear el resumen de tu perfil y tu plan personalizado\n18-25 años\n26-35 años\n36-45 años\n46-55 años\nMás de 55 años",
+      "textHash": "cd6606e660ef",
+      "dhash": "1111000011001100100000111000000110000001001000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "26-35 años"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#over_people_have_chosen",
+      "path": "/qs/cleaning-game-es",
+      "title": "Más de 250 000 personas han elegido Chillio",
+      "kind": "info",
+      "text": "Más de 250 000 personas\nhan elegido Chillio\nChillio no está afiliado, respaldado ni patrocinado por estos medios. Las referencias remiten a investigaciones publicadas que inspiraron nuestro enfoque\nContinuar",
+      "textHash": "00460c46e6e0",
+      "dhash": "1111000011100100111100001111000011001000111010001000011010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#goal",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cuál es tu objetivo principal con Chillio?",
+      "kind": "question",
+      "text": "¿Cuál es tu objetivo principal con Chillio?\n🏠 Organizar mi hogar\n🪄 Reducir el desorden\n🔄 Dejar de procrastinar\n✨ Hacer las tareas más fáciles\n🧠 Reducir mi carga mental\n😊 Otro\nContinuar",
+      "textHash": "890ad0adadfa",
+      "dhash": "1011000010110000110000011001000110010001100000000001000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🏠 Organizar mi hogar",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#yourFirstGoal",
+      "path": "/qs/cleaning-game-es",
+      "title": "¡Genial, acabas de fijar tu primer objetivo! Te ayudaremos a crear un plan sencillo y realista para ordenar tu espacio",
+      "kind": "info",
+      "text": "¡Genial, acabas de fijar tu primer objetivo! Te ayudaremos a crear un plan sencillo y realista para ordenar tu espacio\nContinuar",
+      "textHash": "4d461a856d66",
+      "dhash": "0011001010001100110100000111000011100000011010001000001010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_your_current_living_situation",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cuál es tu situación actual?",
+      "kind": "question",
+      "text": "¿Cuál es tu situación actual?\n🧑 Vivo solo/a\n🏡 Vivo con mi familia\n👩‍❤️‍👨 Vivo en pareja\n👭 Piso compartido",
+      "textHash": "8fc7aed7f695",
+      "dhash": "1011001010000100101000011010000100010000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧑 Vivo solo/a"
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#how_clean_is_your_space_right_now",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué tan limpio está tu espacio ahora mismo?",
+      "kind": "question",
+      "text": "¿Qué tan limpio está tu espacio ahora mismo?\n🚨 Es un caos\n🌀 Un poco desordenado\n😌 Bastante ordenado\n🌟 Superorganizado",
+      "textHash": "0dc61a11efc8",
+      "dhash": "1011001010101000100000011110010100010000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🚨 Es un caos"
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#how_often_do_you_feel_overwhelmed_by_cleaning_tasks",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Con qué frecuencia te sientes agobiado/a por las tareas del hogar?",
+      "kind": "question",
+      "text": "¿Con qué frecuencia te sientes agobiado/a por las tareas del hogar?\n🥴 Todos los días\n‍‍😵‍💫 Varias veces por semana\n🤷 A veces\n💪 Rara vez o nunca",
+      "textHash": "ccbaac4664db",
+      "dhash": "1011001010110010100000011000000110100000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🥴 Todos los días"
+      }
+    },
+    {
+      "n": 9,
+      "file": "09.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#which_areas_stress_you_out_most",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué aspectos de llevar tu hogar te estresan más?",
+      "kind": "question",
+      "text": "¿Qué aspectos de llevar tu hogar te estresan más?\nElige todas las que correspondan\n🧹 La limpieza\n🍳 Cocinar\n🛒 Hacer la compra\n🧺 La colada\n📋 La organización diaria\n💸 Facturas y recados\nContinuar",
+      "textHash": "e7e68183cf28",
+      "dhash": "1011001011001000110000011000000111000001101000000000000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🧹 La limpieza",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 10,
+      "file": "10.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_would_you_like_help_with_first",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Con qué te gustaría recibir ayuda primero?",
+      "kind": "question",
+      "text": "¿Con qué te gustaría recibir ayuda primero?\n🏠 Volver a poner orden en casa\n🧹 Mantener bajo control el desorden diario\n📦 Ordenar una zona concreta\n🌱 Que limpiar sea más llevadero",
+      "textHash": "2882a910fa16",
+      "dhash": "1111000011100000100000001000100110000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🏠 Volver a poner orden en casa"
+      }
+    },
+    {
+      "n": 11,
+      "file": "11.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_makes_it_hard_for_you_to_clean",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué te impide empezar?",
+      "kind": "question",
+      "text": "¿Qué te impide empezar?\nElige todas las que correspondan\n😩 Estoy demasiado cansado/a\n🧠 Me agobio\n⏰ No tengo tiempo\n🧽 No lo disfruto\nContinuar",
+      "textHash": "f87fa5e33346",
+      "dhash": "1111000011001100110000011100000100010000000000000000000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😩 Estoy demasiado cansado/a",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 12,
+      "file": "12.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#challenge",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué es lo más difícil de mantener tu casa ordenada?",
+      "kind": "question",
+      "text": "¿Qué es lo más difícil de mantener tu casa ordenada?\nElige todas las que se apliquen a ti\n🔁 Mantener las rutinas\n🗑 Lidiar con el desorden\n👫 Gestionar el desorden de los demás\n⚖️ Compaginar trabajo y tareas\n🧸 Estar al día con las cosas de los niños\n✨ Otro\nContinuar",
+      "textHash": "39771f0b2d5a",
+      "dhash": "1011000011101000100100011001000110001001100000010101000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🔁 Mantener las rutinas",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 13,
+      "file": "13.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#do_you_want_to_make_your_cleaning_easier_and_more_fun",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Quieres que limpiar sea más fácil y divertido?",
+      "kind": "question",
+      "text": "¿Quieres que limpiar sea más fácil y divertido?\n😍 ¡Sí, totalmente!\n🤔 Quizás\n😕 No",
+      "textHash": "da03a2791960",
+      "dhash": "1011001010100000100001010001000000000000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😍 ¡Sí, totalmente!"
+      }
+    },
+    {
+      "n": 14,
+      "file": "14.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#scientifically_proven_tools_to_get_a_more_organized_life",
+      "path": "/qs/cleaning-game-es",
+      "title": "Chillio se basa en métodos de productividad respaldados por la ciencia",
+      "kind": "info",
+      "text": "Chillio se basa en métodos de productividad respaldados por la ciencia\nTu plan se basa en técnicas de TCC procedentes de investigaciones conductuales revisadas por pares.\nChillio no está afiliado, respaldado ni patrocinado por estas instituciones. Las referencias remiten a investigaciones publicadas que inspiraron nuestro enfoque\nContinuar",
+      "textHash": "35f94bf01e64",
+      "dhash": "1011001011000000111100001111000011110000111100001000010010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 15,
+      "file": "15.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#i_waste_more_time_deciding_what_to_clean_than_actually_cleaning",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "8ec1a0e010e1",
+      "dhash": "1111000011101000110000001110000001111000000001001011001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 16,
+      "file": "16.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#i_keep_a_running_list_in_my_head_and_it_never_gets_shorter",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "09032756cc15",
+      "dhash": "1111000011100000110000001110000011110000000001001011001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 17,
+      "file": "17.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#at_the_end_of_the_day_i_often_regret_not_getting_more_done",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "c9c80a988d3a",
+      "dhash": "1111000011100000110000001110000000001100000010001011001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 18,
+      "file": "18.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#i_find_myself_stuck_in_unhealthy_routines_that_are_hard_to_break",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "3366fdaff475",
+      "dhash": "1111000011100000110000001110000000000100000010001011001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 19,
+      "file": "19.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#i_get_anxious_when_i_have_too_much_to_do_and_dont_know_where_to_begin",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "8fe8053e70c4",
+      "dhash": "1111000011100000110100001110000011100100000010001011001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 20,
+      "file": "20.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#i_tend_to_avoid_cleaning_until_its_truly_necessary",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Te identificas con esta afirmación?",
+      "kind": "question",
+      "text": "¿Te identificas con esta afirmación?\n👎\nNo\n🤷\nNeutral\n👍\nSí",
+      "textHash": "f84f8a0fc8b5",
+      "dhash": "1111000011100000010000010111001000001100010010001001001010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "👎 No"
+      }
+    },
+    {
+      "n": 21,
+      "file": "21.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#summary_of_your_cleaning_personality_profile",
+      "path": "/qs/cleaning-game-es",
+      "title": "Resumen de tu perfil de personalidad",
+      "kind": "info",
+      "text": "Resumen de tu perfil de personalidad\nPensar demasiado y procrastinar influyen mucho en cómo llevas tu hogar\nContinuar",
+      "textHash": "16e87fcdc624",
+      "dhash": "1111000011101000110111001100110011101000100110001100011010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 22,
+      "file": "22.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_habits_would_you_like_to_start",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué hábitos te gustaría empezar?",
+      "kind": "question",
+      "text": "¿Qué hábitos te gustaría empezar?\nElige todas las que correspondan\n🛏️ Hacer la cama\n🧹 Ordenar cada día\n🧺 Hacer la colada con regularidad\n🍳 Planificar las comidas\n🛒 Tener la compra al día\n🌙 Ordenar antes de dormir\n😊 Otro\nContinuar",
+      "textHash": "f71400b02066",
+      "dhash": "1111000011100000110001001011000011010011100010010100000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🛏️ Hacer la cama",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 23,
+      "file": "23.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_habits_would_you_like_to_break",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué hábitos te gustaría dejar?",
+      "kind": "question",
+      "text": "¿Qué hábitos te gustaría dejar?\nElige todas las que correspondan\n🍽️ Acumular platos sucios\n🧺 Dejar la ropa por ahí\n🧳 Dejar que el desorden crezca\n🚫 Saltarme las tareas\n🔁 El todo o nada\n😊 Otro\nContinuar",
+      "textHash": "6ff3c584193d",
+      "dhash": "1011000011000000101000011000000110000001100000000000000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🍽️ Acumular platos sucios",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 24,
+      "file": "24.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#what_would_make_your_plan_more_fun_or_helpful",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Qué haría tu plan más divertido o útil?",
+      "kind": "question",
+      "text": "¿Qué haría tu plan más divertido o útil?\nElige todas las que correspondan\n🎯 Ganar puntos por las tareas\n📈 Seguir mi progreso\n📘 Aprender algo nuevo\n🙌 Recibir ánimos\n😌 Otro\nContinuar",
+      "textHash": "acd92dc354b0",
+      "dhash": "1011000011010100101000011000001110001000010000000000000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🎯 Ganar puntos por las tareas",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 25,
+      "file": "25.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#chillio_is_building_a_daily_routine_you_ll_actually_enjoy",
+      "path": "/qs/cleaning-game-es",
+      "title": "Chillio está creando una rutina diaria que de verdad vas a disfrutar",
+      "kind": "info",
+      "text": "Chillio está creando una rutina diaria que de verdad vas a disfrutar\nDivertida, gratificante y pensada para que avanzar no cueste: sin estrés, solo buenas vibras.\n¡Vamos!",
+      "textHash": "81f1a9af71b4",
+      "dhash": "1011000011110000101101101011000011011000101100101000010010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "¡Vamos!"
+      }
+    },
+    {
+      "n": 26,
+      "file": "26.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#move_now_become_the_best_version_of_yourself",
+      "path": "/qs/cleaning-game-es",
+      "title": "¡Empieza ya! Conviértete en la mejor versión de ti",
+      "kind": "info",
+      "text": "¡Empieza ya! Conviértete en la mejor versión de ti\nLos resultados pueden variar. Ilustración solo como referencia.\nContinuar",
+      "textHash": "4a86830f9bec",
+      "dhash": "1011000011001100110011001100110010001010100000101000001010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 27,
+      "file": "27.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#how_do_you_want_to_feel_at_home",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cómo quieres sentirte en casa?",
+      "kind": "question",
+      "text": "¿Cómo quieres sentirte en casa?\nElige todas las que correspondan\n😌 Tranquilo/a\n👏 Orgulloso/a\n✅ Con todo bajo control\n🏡 Cómodo/a\n✨ Motivado/a\nContinuar",
+      "textHash": "d2b636e6a726",
+      "dhash": "1011000011001100110000111100000111001000000000000000000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "😌 Tranquilo/a",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 28,
+      "file": "28.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#dailyCommitment",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cuánto tiempo puedes dedicar cada día a tu objetivo?",
+      "kind": "question",
+      "text": "¿Cuánto tiempo puedes dedicar cada día a tu objetivo?\n🖐️️ 5 min/día\n🕙️️ 10 min/día\n🧼️️ 15 min/día\n🧽️️ 20 min/día",
+      "textHash": "ea0c9843137a",
+      "dhash": "1011000011001100110000011100000100100000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🖐️️ 5 min/día"
+      }
+    },
+    {
+      "n": 29,
+      "file": "29.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#the_only_app_you_need_to_keep_your_home_running_smoothly",
+      "path": "/qs/cleaning-game-es",
+      "title": "La única app que necesitas para que tu hogar funcione sin problemas",
+      "kind": "info",
+      "text": "La única app que necesitas para que tu hogar funcione sin problemas\nDedica solo 5 min al día a pequeños hábitos y siente que controlas más tu espacio en\n3 meses.\nEl gráfico es una ilustración no personalizada y los resultados pueden variar.\n¡Vamos!",
+      "textHash": "d0e00262790f",
+      "dhash": "1011000011110000111111000110110010100010100001101010100010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "¡Vamos!"
+      }
+    },
+    {
+      "n": 30,
+      "file": "30.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#generating_your_cleaning_plan",
+      "path": "/qs/cleaning-game-es",
+      "title": "Estamos preparando tu transformación...",
+      "kind": "question",
+      "text": "Estamos preparando tu transformación...\nDefiniendo tus objetivos\nPara continuar, responde\n¿Te resulta fácil seguir un plan?\n🌟\nTotalmente\n☹️️\nNo mucho\nMás de 250 000 personas confían en nosotros\nEsta app es motivadora y quita...\nErica\nEsta app es motivadora y quita el agobio de las cosas que antes evitaba como la peste hasta que ya no podía ignorarlas. Me ha ayudado con la parálisis ante las tareas y con no saber por dónde empezar.\nLa idea del temporizador, ¡genial! ¡Gracias!\nRobyn\nMe encanta la idea de pequeñas tareas con temporizador, nunca se me había ocurrido. Así me agobio menos y puedo avanzar poco a poco a lo largo del día, a mi ritmo, sin sentirme desbordada.\nEsta app me ayuda mucho en mi día a día...\nShon\nEsta app me ayuda mucho en mi día a día. Fácil de entender y de poner en práctica. Ahora entiendo mejor cómo funciona mi mente. Gracias.\nIr paso a paso me funciona\nAnnette\nDarme permiso para avanzar a pequeños pasos cada día para acabar con el desorden me ha ayudado muchísimo. Siento que ordenar ahora está a mi alcance.\nReseñas destacadas de Trustpilot.",
+      "textHash": "14b07ea072fb",
+      "dhash": "1011000110000000011000010111000101110001000000011000010001000001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🌟 Totalmente"
+      }
+    },
+    {
+      "n": 31,
+      "file": "31.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#generating_your_cleaning_plan",
+      "path": "/qs/cleaning-game-es",
+      "title": "Estamos preparando tu transformación...",
+      "kind": "question",
+      "text": "Estamos preparando tu transformación...\nDefiniendo tus objetivos\nAnalizando tu espacio\nPara continuar, responde\n¿Tienes algún hábito que nunca te saltas?\n🌟\nTotalmente\n☹️️\nNo mucho\nMás de 250 000 personas confían en nosotros\nEsta app es motivadora y quita...\nErica\nEsta app es motivadora y quita el agobio de las cosas que antes evitaba como la peste hasta que ya no podía ignorarlas. Me ha ayudado con la parálisis ante las tareas y con no saber por dónde empezar.\nLa idea del temporizador, ¡genial! ¡Gracias!\nRobyn\nMe encanta la idea de pequeñas tareas con temporizador, nunca se me había ocurrido. Así me agobio menos y puedo avanzar poco a poco a lo largo del día, a mi ritmo, sin sentirme desbordada.\nEsta app me ayuda mucho en mi día a día...\nShon\nEsta app me ayuda mucho en mi día a día. Fácil de entender y de poner en práctica. Ahora entiendo mejor cómo funciona mi mente. Gracias.\nIr paso a paso me funciona\nAnnette\nDarme permiso para avanzar a pequeños pasos cada día para acabar con el desorden me ha ayudado muchísimo. Siento que ordenar ahora está a mi alcance.\nReseñas destacadas de Trustpilot.",
+      "textHash": "c70d5fe20596",
+      "dhash": "1011000010100010001000010110100101110001000000011001100000000001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🌟 Totalmente"
+      }
+    },
+    {
+      "n": 32,
+      "file": "32.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#generating_your_cleaning_plan",
+      "path": "/qs/cleaning-game-es",
+      "title": "Estamos preparando tu transformación...",
+      "kind": "question",
+      "text": "Estamos preparando tu transformación...\nDefiniendo tus objetivos\nAnalizando tu espacio\nCreando tu plan de limpieza\nPara continuar, responde\n¿Te ayudaría un plan claro a no perder el rumbo?\n🌟\nTotalmente\n☹️️\nNo mucho\nMás de 250 000 personas confían en nosotros\nEsta app es motivadora y quita...\nErica\nEsta app es motivadora y quita el agobio de las cosas que antes evitaba como la peste hasta que ya no podía ignorarlas. Me ha ayudado con la parálisis ante las tareas y con no saber por dónde empezar.\nLa idea del temporizador, ¡genial! ¡Gracias!\nRobyn\nMe encanta la idea de pequeñas tareas con temporizador, nunca se me había ocurrido. Así me agobio menos y puedo avanzar poco a poco a lo largo del día, a mi ritmo, sin sentirme desbordada.\nEsta app me ayuda mucho en mi día a día...\nShon\nEsta app me ayuda mucho en mi día a día. Fácil de entender y de poner en práctica. Ahora entiendo mejor cómo funciona mi mente. Gracias.\nIr paso a paso me funciona\nAnnette\nDarme permiso para avanzar a pequeños pasos cada día para acabar con el desorden me ha ayudado muchísimo. Siento que ordenar ahora está a mi alcance.\nReseñas destacadas de Trustpilot.",
+      "textHash": "9e1182f7358d",
+      "dhash": "0011000010100011001000110110100101110001000000011000010000100001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "🌟 Totalmente"
+      }
+    },
+    {
+      "n": 33,
+      "file": "33.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#capture_email_for_cleaning_plan",
+      "path": "/qs/cleaning-game-es",
+      "title": "Introduce tu email para recibir tu plan personalizado",
+      "kind": "email",
+      "text": "Introduce tu email para recibir tu plan personalizado\nRespetamos tu privacidad y nos comprometemos a proteger tus datos personales. Tus datos se tratarán de acuerdo con nuestra Política de privacidad\nIncluido con tu plan:\nPlanificador de limpieza imprimible\nContinuar",
+      "textHash": "81f2ef8362c1",
+      "dhash": "1011000011001000100001000100000101001000001100101111000010110000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "email": "yelyzavetabazyla+fw2612121802chillio11@gmail.com",
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 34,
+      "file": "34.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#first_name",
+      "path": "/qs/cleaning-game-es",
+      "title": "¿Cómo te llamas? 👋",
+      "kind": "info",
+      "text": "¿Cómo te llamas? 👋\nLo usaremos para personalizar tu plan\nTu nombre\nContinuar",
+      "textHash": "3f965023a648",
+      "dhash": "1111000011110000001100100000000000000000000010001010000010110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "fallback": "Continuar"
+      }
+    },
+    {
+      "n": 35,
+      "file": "35.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#percent_of_chillio_users_feel_in_control_of_their_home_in_just_4_weeks",
+      "path": "/qs/cleaning-game-es",
+      "title": "¡El 92 % de los usuarios de Chillio crean su rutina desde el primer día!",
+      "kind": "info",
+      "text": "¡El 92 % de los usuarios de Chillio crean su rutina desde el primer día!\nSegún datos de la app Chillio, agosto de 2026\nContinuar",
+      "textHash": "313a4e8865be",
+      "dhash": "1011001010110010001100000011000010011100000000011000111010001110",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Continuar"
+      }
+    },
+    {
+      "n": 36,
+      "file": "36.webp",
+      "url": "https://my-chillio.com/qs/cleaning-game-es?utm_source=CHI_web_fb&utm_campaign=%7B%7Bcampaign.name%7D%7D&utm_content=%7B%7Badset.name%7D%7D&utm_ad=%7B%7Bad.name%7D%7D&utm_id=%7B%7Bcampaign.id%7D%7D&utm_term=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad.id%7D%7D&quizName=cleaning-game-es&profile=male&customToken=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImV4cCI6MTc5NzEwNDQyMCwiaWF0IjoxNzk3MTAwODIwLCJzdWIiOiIxMDk3NDg1Mzk4ODkwLWNvbXB1dGVAZGV2ZWxvcGVyLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJ1aWQiOiIyQVdmTW16aHBGVTRkTVBCQVZSNWJlbU9FWTMzIn0.P1LLnHocfsaqcrXv-sqAVzIMjbEhGiZSOqzTp3Ai6x5dsEOLg3HWoCZkYo1p4gGL780psgKCTULfxXWaLwAJQL8oV75dZzFls6rGyldUN8yzZqFvWEQM6CBgv0bk-dgzPnPbxYaWVoeTZIBsBf-eEkVgkHoG1BPtWmuwY4aQBZqBnZBxPQ6S85fUbomUmR4CDi8Xj0oER02IE8Dbr7rq6v8LwFBblnpeuRehZdhiY4slg9BZr-w4dB0aJnMrelqdTTEELRDbp_hIXMdQXNuupXnqoCZIv8daXCOU4kPEhqrIsVuFJCKJ7TohIDpS8jMLdY_LNm-KfYE0RgpH2Z7HJg#scratch_card_cleaning_game",
+      "path": "/qs/cleaning-game-es",
+      "title": "50%",
+      "kind": "info",
+      "text": "¡Rasca para descubrir tu descuento!\nQueremos que empieces tu camino con una bonita sorpresa\n50%\nde descuento\nen tu plan personalizado\n¡Tu código promocional!\nalex_december26",
+      "textHash": "3f49748b95b9",
+      "dhash": "1111000011100000110011001100110011000100110101000000001110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "default"
+      }
+    }
+  ],
+  "features": {
+    "totalSteps": 36,
+    "stop": "timeout",
+    "emailStep": 33,
+    "paywallStep": null,
+    "questions": 25,
+    "socialProof": 0,
+    "popups": 0,
+    "loader": false,
+    "prices": [],
+    "discount": null,
+    "timer": false,
+    "trial": false,
+    "moneyBack": false
+  }
+}

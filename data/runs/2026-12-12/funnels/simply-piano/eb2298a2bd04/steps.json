@@ -1,0 +1,376 @@
+{
+  "url": "https://join-piano.hellosimply.com/bundle-quiz",
+  "key": "join-piano.hellosimply.com/bundle-quiz#adult",
+  "why": "ad",
+  "ads": 12,
+  "adShot": "simply-piano-ce01e92a93f9.webp",
+  "adId": "1665536858316927",
+  "variant": "adult",
+  "baseKey": "join-piano.hellosimply.com/bundle-quiz",
+  "dir": "funnels/simply-piano/eb2298a2bd04",
+  "stop": "paywall",
+  "proxied": true,
+  "email": "yelyzavetabazyla+fw2612121802simplypiano12@gmail.com",
+  "emailNote": null,
+  "signedUp": null,
+  "restartUrl": null,
+  "finalUrl": "https://join-piano.hellosimply.com/bundle-quiz/plan",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/welcome",
+      "path": "/bundle-quiz/welcome",
+      "title": "Everything your child needs to learn piano",
+      "kind": "info",
+      "text": "Everything your child needs to learn piano\nGet a keyboard, paired with fun, step-by-step lessons in the Simply Piano app.\nGET STARTED",
+      "textHash": "258c22bedaf2",
+      "dhash": "0010011000101011001010110000111100110111000011111000111000110000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "GET STARTED"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/age",
+      "path": "/bundle-quiz/age",
+      "title": "What is your child’s age?",
+      "kind": "question",
+      "text": "What is your child’s age?\nSimply Piano will adapt according to their age and taste\n4-7\n8-12\n13-17\nI’m an adult learner",
+      "textHash": "c65ed88825c3",
+      "dhash": "0101010101001101111000001101100010011000000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "4-7"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/experience",
+      "path": "/bundle-quiz/experience",
+      "title": "Does your child have any previous experience playing piano?",
+      "kind": "question",
+      "text": "Does your child have any previous experience playing piano?\nThey don’t need any to get started\nNo, they are starting from scratch\nYes, but they are not very confident\nYes, they play well on their own",
+      "textHash": "ed95f3d13b7e",
+      "dhash": "0000011100010111111010101011011000000100000000000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "No, they are starting from scratch"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/beginner",
+      "path": "/bundle-quiz/beginner",
+      "title": "No worries - no previous experience is needed!",
+      "kind": "info",
+      "text": "No worries - no previous experience is needed!\nSimply Piano guides your child from first notes to songs they love and the best part is that you don’t need to be a piano expert.\nFun fact: 86% of beginners learn to play their first song with both hands within 11 days.\n*Based on September 2026 data\nCONTINUE",
+      "textHash": "2674ccbd0b81",
+      "dhash": "0011001100111011010010110101001100001111000011011000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/genres",
+      "path": "/bundle-quiz/genres",
+      "title": "Which genres would they be excited to play?",
+      "kind": "question",
+      "text": "Which genres would they be excited to play?\nPick as many as you want\nPop\nClassical\nRock\nDisney\nJazz & Blues\nMusicals\nTV, Movie & Games\nCONTINUE",
+      "textHash": "c94a3945db91",
+      "dhash": "0101001100010011101111001011000010011000100111001000110000001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "Pop",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 6,
+      "file": "06.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/catalog",
+      "path": "/bundle-quiz/catalog",
+      "title": "Great choices! Our 5000+ song catalog is at their disposal",
+      "kind": "info",
+      "text": "Great choices!\nOur 5000+ song catalog is at their disposal\nNew songs are added weekly!\nCONTINUE",
+      "textHash": "8a050645ceb5",
+      "dhash": "0001011100011011001000110000011100010011001100110100110110110010",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 7,
+      "file": "07.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/motivation",
+      "path": "/bundle-quiz/motivation",
+      "title": "How can we help your child stay excited about learning?",
+      "kind": "question",
+      "text": "How can we help your child stay excited about learning?\nLet’s find the approach that keeps them loving their practice!\nBy earning rewards or badges\nBy playing music they enjoy\nBy doing short, fun sessions\nBy following a simple routine\nBy learning with friends or family\nCONTINUE",
+      "textHash": "57e80036ad8b",
+      "dhash": "0000011100001111100110101001001010010110100101101100000000001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "By earning rewards or badges",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 8,
+      "file": "08.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/practice",
+      "path": "/bundle-quiz/practice",
+      "title": "Practice time becomes play time!",
+      "kind": "info",
+      "text": "Practice time becomes play time!\nWith rewards - learning will be fun and exciting!\nCONTINUE",
+      "textHash": "77e9a764904c",
+      "dhash": "0000011100001101001000100010001100000011000001110000110110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 9,
+      "file": "09.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/keyboard",
+      "path": "/bundle-quiz/keyboard",
+      "title": "Do you have a piano or keyboard yet?",
+      "kind": "question",
+      "text": "Do you have a piano or keyboard yet?\nYes\nNo",
+      "textHash": "f45624f3c262",
+      "dhash": "0001011100010110100011101100010010111000000001000000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "Yes"
+      }
+    },
+    {
+      "n": 10,
+      "file": "10.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/owned-app",
+      "path": "/bundle-quiz/owned-app",
+      "title": "Simply piano works with any piano or keyboard",
+      "kind": "info",
+      "text": "Simply piano works with any piano or keyboard\nThe app listens as you play and gives real-time feedback to show you what went well and what to work on - right in the moment!\nCONTINUE",
+      "textHash": "9140a95c89d3",
+      "dhash": "0011001100010001000001110011001100001111010011000010000001001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 11,
+      "file": "11.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/screen-time",
+      "path": "/bundle-quiz/screen-time",
+      "title": "How familiar is this feeling?",
+      "kind": "question",
+      "text": "How familiar is\nthis feeling?\nI can’t control every minute they’re on a screen, but I can help make some of that time count\n1\n2\n3\n4\n5\nNot at all\nVery much",
+      "textHash": "ae3bac3fc196",
+      "dhash": "1000011000000111011100110011001111000000000000010000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "3"
+      }
+    },
+    {
+      "n": 12,
+      "file": "12.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/screen-time-response",
+      "path": "/bundle-quiz/screen-time-response",
+      "title": "We get it - screen time should count!",
+      "kind": "info",
+      "text": "We get it - screen time should count!\nSimply Piano turns screen time into real learning - helping your child build skills, joy, and confidence from day one.\nCONTINUE",
+      "textHash": "0266ea982e25",
+      "dhash": "0011011100010111011100110000001100010111000011110000110110000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 13,
+      "file": "13.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/goals",
+      "path": "/bundle-quiz/goals",
+      "title": "What would you love your child to get out of learning piano?",
+      "kind": "question",
+      "text": "What would you love your child to get out of learning piano?\nPick up to 3 goals\nBuild confidence and pride\nImprove focus and discipline\nBuild a lifelong skill\nPlay songs they love\nLearn to read and understand music\nPlay with both hands\nTrain their musical ear\nLearn how to play chords\nTrain their ear and play by ear\nCONTINUE",
+      "textHash": "196e9828a567",
+      "dhash": "0000111100010111110000101000111010001110100101001000010001001101",
+      "h": 946,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "Build confidence and pride + Improve focus and discipline + Build a lifelong skill",
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 14,
+      "file": "14.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/goals-response",
+      "path": "/bundle-quiz/goals-response",
+      "title": "Awesome choices!",
+      "kind": "info",
+      "text": "Awesome choices!\nWe’ll help your child reach their goals, one note at a time.\nCONTINUE",
+      "textHash": "80825a648f8a",
+      "dhash": "0000011100010011100001101000111000001001000001111100000000000001",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 15,
+      "file": "15.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/routine",
+      "path": "/bundle-quiz/routine",
+      "title": "How often do you estimate they will play?",
+      "kind": "question",
+      "text": "How often do you estimate they will play?\nOnce in a while\nA few times a week\nEvery day\nNot sure yet\nPro Tip: Even 10 minutes, 2-3 times a week is enough to see results",
+      "textHash": "bffd77196e5d",
+      "dhash": "0000101100101011011011000011100001010011010010111000000000000000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "Once in a while"
+      }
+    },
+    {
+      "n": 16,
+      "file": "16.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/personal-plan",
+      "path": "/bundle-quiz/personal-plan",
+      "title": "Based on your answers, we’re creating your child a personalized plan",
+      "kind": "loader",
+      "text": "Based on your answers, we’re creating your child a personalized plan\nYou can adjust it anytime\nAligning with their goals\n3 goals selected\nAligning with their goals complete.\nPersonalizing their songs\nPop\nPersonalizing their songs complete.\nAdjusting their course level\n4–7, Starting from scratch\nAdjusting their course level complete.\nCONTINUE",
+      "textHash": "30ea957fbf9b",
+      "dhash": "0010101100001111010111000110110100101101000011010010000100001101",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 17,
+      "file": "17.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/timeline",
+      "path": "/bundle-quiz/timeline",
+      "title": "Read and play sheet music in just 14 days",
+      "kind": "info",
+      "text": "Their personal plan is ready!\nRead and play sheet music in just 14 days\n6\nr\nD\ne\nc\n \n2\n6\nR\ne\na\nd\n \ns\nh\ne\ne\nt\nm\nu\ns\ni\nc\n1\n \nh\nr\nL\ne\na\nr\nn\n \nf\ni\nr\ns\nt\n5\n \nn\no\nt\ne\ns\n4\n \nd\na\ny\ns\nP\nl\na\ny\n \nw\ni\nt\nh\nb\no\nt\nh\nh\na\nn\nd\ns\nT\no\nd\na\ny\nLearn the first 5 notes in 1 hour. Play with both hands in 4 days. Read sheet music by Dec 26.\nWe’ll make sure everything is in place to help them succeed!\nCONTINUE",
+      "textHash": "c18b0cbc56b7",
+      "dhash": "0001111000101011100101010001111001100001000011110000100110010000",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "cta": "CONTINUE"
+      }
+    },
+    {
+      "n": 18,
+      "file": "18.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/account",
+      "path": "/bundle-quiz/account",
+      "title": "Your child’s piano kit is ready!",
+      "kind": "email",
+      "text": "Your child’s piano kit is ready!\nCreate a free account to unlock their learning plan and matched keyboard.\nCREATE FREE ACCOUNT\nBy creating an account, you agree to our Terms of Use.\nTo learn how we process personal data, see our Privacy Policy.",
+      "textHash": "8d0a73f67c47",
+      "dhash": "0000110100001111001100110001011101010101101000110000000100001011",
+      "h": 844,
+      "prices": [],
+      "action": {
+        "filled": true,
+        "email": "yelyzavetabazyla+fw2612121802simplypiano12@gmail.com",
+        "fallback": "CREATE FREE ACCOUNT"
+      }
+    },
+    {
+      "n": 19,
+      "file": "19.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/kit",
+      "path": "/bundle-quiz/kit",
+      "title": "Your child’s piano kit!",
+      "kind": "info",
+      "text": "Your child’s\npiano kit!\nFirst song!\nMoana\nHow far I’ll go\nStep-by-step\nlessons\nPositive\nScreen Time\nSongs\nthey love\nTheir keyboard match\nCasio CT-S200\n★ 4.5 · 1.9K reviews\n90%\nMATCH\n↗ Beginner-friendly\n↗ 61 keys\n↗ Lightweight\n+\nTHAT’S GREAT!",
+      "textHash": "901d4f1a0588",
+      "dhash": "1000011001000101010100010101010101001111010011010101010100001101",
+      "h": 862,
+      "prices": [],
+      "action": {
+        "answerSource": "previous run",
+        "opt": "THAT’S GREAT!"
+      }
+    },
+    {
+      "n": 20,
+      "file": "20.webp",
+      "url": "https://join-piano.hellosimply.com/bundle-quiz/plan",
+      "path": "/bundle-quiz/plan",
+      "title": "Choose your plan",
+      "kind": "paywall",
+      "text": "Your kit offer\nends in 14:43\n30-day money-back guarantee\nChoose your plan\nChoose your plan\nMOST POPULAR\nKeyboard + Simply Piano\n12 months Premium · 2 profiles\n$244\nor $20/mo\nCasio CT-S200\nOnly 9 units left.\n✓\nLimited offer: keyboard is yours to keep forever!\nSimply Piano only\n12 months Premium · 2 profiles\n$243\nTODAY\nOrder your bundle\nPay $244 today.\nIN 1–3 BUSINESS DAYS\nIt arrives, ready to play\nFree shipping. Plug in, open the app.\nNEXT 30 DAYS\nDecide with zero pressure\nNot loving it? Full refund — keyboard too.\nWhy parents love\nthe Simply Piano kit\nBeginner-friendly keyboard + guided lessons\n10+ years of piano teaching expertise\nPlayful challenges that make learning fun\n5,000+ songs, from classics to pop hits\n“We didn’t know which keyboard to choose or how to help our daughter start. Having the Casio and Simply Piano together gave us a clear place to begin.”\nRebecca H.\n“The keyboard fits nicely in our living room, and our son follows the lessons on our tablet. He loves showing us what he’s learned after each session.”\nTammi W.\n“I don’t play piano, so I wasn’t sure how much help she’d need. The app guides her while she plays on the keyboard, and I get to cheer her on.”\nJennifer A.\nKeyboard specifications\nModel\nCasio CT-S200\nKeys\n61 full-size keys\nKey feel\nLight\nSound quality\nGood\nPower\nYes\nWeight\n27 lbs\nFAQ\nIs this suitable for a complete beginner?\nYes! Simply Piano guides your child step by step, with no previous musical experience needed. In fact, 86% of beginners learn t",
+      "textHash": "7e9dcae66609",
+      "dhash": "1000011000110011010001010100110100111001001011000001111000011011",
+      "h": 2478,
+      "prices": [
+        "$244",
+        "$20",
+        "$243"
+      ]
+    }
+  ],
+  "features": {
+    "totalSteps": 20,
+    "stop": "paywall",
+    "emailStep": 18,
+    "paywallStep": 20,
+    "questions": 8,
+    "socialProof": 0,
+    "popups": 0,
+    "loader": true,
+    "prices": [
+      "$244",
+      "$20",
+      "$243"
+    ],
+    "discount": null,
+    "timer": true,
+    "trial": false,
+    "moneyBack": true
+  }
+}

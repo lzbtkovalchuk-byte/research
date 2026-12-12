@@ -1,0 +1,3918 @@
+{
+  "date": "2026-12-12",
+  "previous": "2026-11-28",
+  "apps": {
+    "skillsta-vocal-2": {
+      "ads": null,
+      "links": [],
+      "funnels": {
+        "getskillnow.com/quiz": {
+          "firstRun": false,
+          "comparedWith": "getskillnow.com/quiz",
+          "prevDir": "funnels/skillsta-vocal-2/4ad23ce9af85",
+          "prevSteps": 33,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "skillsta-vocal-scanner": {
+      "ads": null,
+      "links": [],
+      "funnels": {
+        "getskillnow.com/quiz/voice_assessment/voice_assessment": {
+          "firstRun": false,
+          "comparedWith": "getskillnow.com/quiz/voice_assessment/voice_assessment",
+          "prevDir": "funnels/skillsta-vocal-scanner/64e78223efd7",
+          "prevSteps": 31,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "skillsta-drawing": {
+      "ads": null,
+      "links": [],
+      "funnels": {
+        "start.getskillnow.com/quiz": {
+          "firstRun": false,
+          "comparedWith": "start.getskillnow.com/quiz",
+          "prevDir": "funnels/skillsta-drawing/953d129ce40c",
+          "prevSteps": 34,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "same",
+              "prev": 34,
+              "why": "",
+              "prevFile": "34.webp"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "imprint": {
+      "ads": {
+        "active": 1400,
+        "prevActive": 1000,
+        "delta": 400,
+        "newInWindow": 15,
+        "newCreatives": 4
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "itunes.apple.com/app/id1482780647",
+          "ads": 77,
+          "prevAds": 52,
+          "first": "2026-10-23",
+          "store": true
+        },
+        {
+          "status": "same",
+          "key": "play.google.com/store/apps/details?id=com.polywise.lucid",
+          "ads": 8,
+          "prevAds": 9,
+          "first": "2026-09-24",
+          "store": true
+        }
+      ],
+      "funnels": {}
+    },
+    "breeze": {
+      "ads": {
+        "active": 28,
+        "prevActive": 28,
+        "delta": 0,
+        "newInWindow": 0,
+        "newCreatives": 0
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "try-breeze.com/funnel/childhood",
+          "ads": 59,
+          "prevAds": 88,
+          "first": "2026-07-08",
+          "store": false
+        },
+        {
+          "status": "new",
+          "key": "try-breeze.com/funnel/childhood_nontrial",
+          "ads": 18,
+          "first": "2026-11-09",
+          "store": false
+        },
+        {
+          "status": "same",
+          "key": "try-breeze.com/childhood",
+          "ads": 1,
+          "prevAds": 1,
+          "first": "2026-07-31",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "try-breeze.com/funnel/childhood": {
+          "firstRun": false,
+          "comparedWith": "try-breeze.com/funnel/childhood",
+          "prevDir": "funnels/breeze/1e1f86ca9474",
+          "prevSteps": 39,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "same",
+              "prev": 34,
+              "why": "",
+              "prevFile": "34.webp"
+            },
+            {
+              "s": "same",
+              "prev": 35,
+              "why": "",
+              "prevFile": "35.webp"
+            },
+            {
+              "s": "same",
+              "prev": 36,
+              "why": "",
+              "prevFile": "36.webp"
+            },
+            {
+              "s": "same",
+              "prev": 37,
+              "why": "",
+              "prevFile": "37.webp"
+            },
+            {
+              "s": "same",
+              "prev": 38,
+              "why": "",
+              "prevFile": "38.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 39,
+              "why": "text",
+              "prevFile": "39.webp",
+              "boxes": []
+            }
+          ],
+          "removed": [
+            {
+              "n": 28,
+              "title": "How much time are you willing to dedicate to a personalized plan to heal your trauma?",
+              "kind": "question",
+              "file": "28.webp"
+            }
+          ]
+        },
+        "try-breeze.com/funnel/childhood_nontrial": {
+          "firstRun": true,
+          "status": [
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "simply-piano": {
+      "ads": {
+        "active": 920,
+        "prevActive": 820,
+        "delta": 100,
+        "newInWindow": 2,
+        "newCreatives": 1
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "hellosimply.com/family/esa",
+          "ads": 3,
+          "prevAds": 4,
+          "first": "2026-09-14",
+          "store": false
+        },
+        {
+          "status": "same",
+          "key": "join-piano.hellosimply.com/start",
+          "ads": 34,
+          "prevAds": 49,
+          "first": "2026-10-01",
+          "store": false
+        },
+        {
+          "status": "same",
+          "key": "join-piano.hellosimply.com/start?flow=tea",
+          "ads": 5,
+          "prevAds": 2,
+          "first": "2026-08-04",
+          "store": false
+        },
+        {
+          "status": "same",
+          "key": "itunes.apple.com/app/id1019442026",
+          "ads": 6,
+          "prevAds": 2,
+          "first": "2026-10-21",
+          "store": true
+        },
+        {
+          "status": "same",
+          "key": "join-piano.hellosimply.com/bundle-quiz",
+          "ads": 12,
+          "prevAds": 12,
+          "first": "2026-11-22",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "join-piano.hellosimply.com/start#child": {
+          "firstRun": false,
+          "comparedWith": "join-piano.hellosimply.com/start#child",
+          "prevDir": "funnels/simply-piano/8074f436bd33",
+          "prevSteps": 31,
+          "status": [
+            {
+              "s": "changed",
+              "prev": 1,
+              "why": "text",
+              "prevFile": "01.webp",
+              "boxes": [
+                {
+                  "t": 27.4,
+                  "l": 13.08,
+                  "w": 35.38,
+                  "h": 12.81
+                },
+                {
+                  "t": 27.4,
+                  "l": 51.54,
+                  "w": 39.23,
+                  "h": 12.81
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 8,
+              "why": "text",
+              "prevFile": "08.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 16,
+              "why": "text",
+              "prevFile": "16.webp",
+              "boxes": [
+                {
+                  "t": 64,
+                  "l": 36.15,
+                  "w": 46.92,
+                  "h": 5.33
+                },
+                {
+                  "t": 70.67,
+                  "l": 24.62,
+                  "w": 46.92,
+                  "h": 5.33
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 22,
+              "why": "text",
+              "prevFile": "22.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 26,
+              "why": "text",
+              "prevFile": "26.webp",
+              "boxes": [
+                {
+                  "t": 17.96,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 21.72
+                },
+                {
+                  "t": 60.86,
+                  "l": 5.38,
+                  "w": 46.92,
+                  "h": 20.38
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 31,
+              "why": "text",
+              "prevFile": "31.webp",
+              "boxes": []
+            }
+          ],
+          "removed": []
+        },
+        "join-piano.hellosimply.com/start#adult": {
+          "firstRun": false,
+          "comparedWith": "join-piano.hellosimply.com/start#adult",
+          "prevDir": "funnels/simply-piano/23f2641d15bf",
+          "prevSteps": 32,
+          "status": [
+            {
+              "s": "changed",
+              "prev": 1,
+              "why": "text",
+              "prevFile": "01.webp",
+              "boxes": [
+                {
+                  "t": 27.4,
+                  "l": 13.08,
+                  "w": 35.38,
+                  "h": 12.81
+                },
+                {
+                  "t": 27.4,
+                  "l": 51.54,
+                  "w": 35.38,
+                  "h": 12.81
+                },
+                {
+                  "t": 43.42,
+                  "l": 13.08,
+                  "w": 35.38,
+                  "h": 14.59
+                },
+                {
+                  "t": 43.42,
+                  "l": 51.54,
+                  "w": 39.23,
+                  "h": 14.59
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 6,
+              "why": "text",
+              "prevFile": "06.webp",
+              "boxes": [
+                {
+                  "t": 46.98,
+                  "l": 13.08,
+                  "w": 46.92,
+                  "h": 5.69
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 16,
+              "why": "text",
+              "prevFile": "16.webp",
+              "boxes": [
+                {
+                  "t": 35.11,
+                  "l": 13.08,
+                  "w": 73.85,
+                  "h": 20.69
+                },
+                {
+                  "t": 57.05,
+                  "l": 24.62,
+                  "w": 58.46,
+                  "h": 6.58
+                },
+                {
+                  "t": 64.89,
+                  "l": 24.62,
+                  "w": 58.46,
+                  "h": 6.58
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 20,
+              "why": "text",
+              "prevFile": "20.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 25,
+              "why": "text",
+              "prevFile": "25.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 27,
+              "why": "text",
+              "prevFile": "27.webp",
+              "boxes": [
+                {
+                  "t": 17.96,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 21.72
+                },
+                {
+                  "t": 40.75,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 40.48
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            }
+          ],
+          "removed": []
+        },
+        "join-piano.hellosimply.com/bundle-quiz#child": {
+          "firstRun": false,
+          "comparedWith": "join-piano.hellosimply.com/bundle-quiz#child",
+          "prevDir": "funnels/simply-piano/b9201ddfa5a0",
+          "prevSteps": 20,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 17,
+              "why": "text",
+              "prevFile": "17.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 19,
+              "why": "text",
+              "prevFile": "19.webp",
+              "boxes": [
+                {
+                  "t": 61.67,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 12.54
+                }
+              ]
+            },
+            {
+              "s": "new"
+            }
+          ],
+          "removed": [
+            {
+              "n": 20,
+              "title": "+",
+              "kind": "paywall",
+              "file": "20.webp"
+            }
+          ]
+        },
+        "join-piano.hellosimply.com/bundle-quiz#adult": {
+          "firstRun": false,
+          "comparedWith": "join-piano.hellosimply.com/bundle-quiz#adult",
+          "prevDir": "funnels/simply-piano/eb2298a2bd04",
+          "prevSteps": 20,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 17,
+              "why": "text",
+              "prevFile": "17.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 19,
+              "why": "text",
+              "prevFile": "19.webp",
+              "boxes": [
+                {
+                  "t": 61.67,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 12.54
+                }
+              ]
+            },
+            {
+              "s": "new"
+            }
+          ],
+          "removed": [
+            {
+              "n": 20,
+              "title": "+",
+              "kind": "paywall",
+              "file": "20.webp"
+            }
+          ]
+        }
+      }
+    },
+    "memoryos": {
+      "ads": {
+        "active": 4,
+        "prevActive": 6,
+        "delta": -2,
+        "newInWindow": 5,
+        "newCreatives": 4
+      },
+      "links": [
+        {
+          "status": "new",
+          "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+          "ads": 3,
+          "first": "2026-12-04",
+          "store": false
+        },
+        {
+          "status": "same",
+          "key": "start.memoryos.com/new-h2?thm=light",
+          "ads": 2,
+          "prevAds": 2,
+          "first": "2026-12-09",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "start.memoryos.com/new-s",
+          "prevAds": 2,
+          "lastSeen": "2026-11-25",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "start.memoryos.com/hp?mos_cfg=newtexts2",
+          "prevAds": 4,
+          "lastSeen": "2026-11-17",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "start.memoryos.com/new-h2?mos_cfg=spanish": {
+          "firstRun": true,
+          "status": [
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            }
+          ],
+          "removed": []
+        },
+        "start.memoryos.com/new-h2?thm=light": {
+          "firstRun": false,
+          "comparedWith": "start.memoryos.com/new-h2?thm=light",
+          "prevDir": "funnels/memoryos/7488926e110a",
+          "prevSteps": 36,
+          "status": [
+            {
+              "s": "changed",
+              "prev": 1,
+              "why": "visual",
+              "prevFile": "01.webp",
+              "boxes": [
+                {
+                  "t": 9.61,
+                  "l": 9.23,
+                  "w": 81.54,
+                  "h": 21.71
+                },
+                {
+                  "t": 41.64,
+                  "l": 5.38,
+                  "w": 81.54,
+                  "h": 30.6
+                },
+                {
+                  "t": 75.44,
+                  "l": 5.38,
+                  "w": 66.15,
+                  "h": 11.03
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "same",
+              "prev": 34,
+              "why": "",
+              "prevFile": "34.webp"
+            },
+            {
+              "s": "same",
+              "prev": 35,
+              "why": "",
+              "prevFile": "35.webp"
+            },
+            {
+              "s": "new"
+            }
+          ],
+          "removed": [
+            {
+              "n": 2,
+              "title": "Your Age Range",
+              "kind": "question",
+              "file": "02.webp"
+            },
+            {
+              "n": 36,
+              "title": "0",
+              "kind": "paywall",
+              "file": "36.webp"
+            }
+          ]
+        }
+      }
+    },
+    "chillio": {
+      "ads": {
+        "active": 26,
+        "prevActive": 25,
+        "delta": 1,
+        "newInWindow": 7,
+        "newCreatives": 5
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "quiz.get-chillio.app/qs/cleaning-game",
+          "ads": 27,
+          "prevAds": 29,
+          "first": "2026-10-09",
+          "store": false
+        },
+        {
+          "status": "new",
+          "key": "quiz.get-chillio.app/qs/cleaning-game-es",
+          "ads": 2,
+          "first": "2026-12-05",
+          "store": false
+        },
+        {
+          "status": "new",
+          "key": "quiz.get-chillio.app/qs/cleaning-game-base",
+          "ads": 1,
+          "first": "2026-12-05",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "quiz.get-chillio.app/qs/cleaning-game": {
+          "firstRun": false,
+          "comparedWith": "quiz.get-chillio.app/qs/cleaning-game",
+          "prevDir": "funnels/chillio/32c02a42bd3b",
+          "prevSteps": 38,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "same",
+              "prev": 34,
+              "why": "",
+              "prevFile": "34.webp"
+            },
+            {
+              "s": "same",
+              "prev": 35,
+              "why": "",
+              "prevFile": "35.webp"
+            },
+            {
+              "s": "same",
+              "prev": 36,
+              "why": "",
+              "prevFile": "36.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "changed",
+              "prev": 38,
+              "why": "text",
+              "prevFile": "38.webp",
+              "boxes": [
+                {
+                  "t": 96.14,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 3.53
+                }
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "n": 5,
+              "title": "Great, you just set your first goal! Chi will help you manage your household on autopilot",
+              "kind": "info",
+              "file": "05.webp"
+            },
+            {
+              "n": 13,
+              "title": "Do you want to make cleaning easier and more fun?",
+              "kind": "question",
+              "file": "13.webp"
+            },
+            {
+              "n": 14,
+              "title": "Here’s how Chi turns cleaning into a game",
+              "kind": "info",
+              "file": "14.webp"
+            },
+            {
+              "n": 22,
+              "title": "You don’t have to figure it all alone anymore",
+              "kind": "info",
+              "file": "22.webp"
+            },
+            {
+              "n": 26,
+              "title": "Chi is building a daily routine you’ll actually enjoy",
+              "kind": "loader",
+              "file": "26.webp"
+            },
+            {
+              "n": 37,
+              "title": "50%",
+              "kind": "info",
+              "file": "37.webp"
+            }
+          ]
+        },
+        "quiz.get-chillio.app/qs/cleaning-game-es": {
+          "firstRun": true,
+          "status": [
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "learna": {
+      "ads": {
+        "active": 654,
+        "prevActive": 662,
+        "delta": -8,
+        "newInWindow": 65,
+        "newCreatives": 39
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "apps.codeway.co/learna-ai",
+          "ads": 51,
+          "prevAds": 4,
+          "first": "2026-11-23",
+          "store": true
+        },
+        {
+          "status": "same",
+          "key": "itunes.apple.com/app/id6478287397",
+          "ads": 49,
+          "prevAds": 49,
+          "first": "2026-10-01",
+          "store": true
+        },
+        {
+          "status": "same",
+          "key": "play.google.com/store/apps/details?id=com.codeway.aitutor",
+          "ads": 1,
+          "prevAds": 31,
+          "first": "2026-11-19",
+          "store": true
+        },
+        {
+          "status": "same",
+          "key": "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4",
+          "ads": 1,
+          "prevAds": 10,
+          "first": "2026-11-16",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "instagram.com/_u/minienglishstories",
+          "prevAds": 2,
+          "lastSeen": "2026-11-18",
+          "store": true
+        }
+      ],
+      "funnels": {
+        "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4": {
+          "firstRun": false,
+          "comparedWith": "onboarding.ailearna.com/onboarding-x5j8n9p2k7m4",
+          "prevDir": "funnels/learna/005ac8f96154",
+          "prevSteps": 31,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 6,
+              "why": "text",
+              "prevFile": "06.webp",
+              "boxes": [
+                {
+                  "t": 27.71,
+                  "l": 5.38,
+                  "w": 85.38,
+                  "h": 6.33
+                },
+                {
+                  "t": 36.75,
+                  "l": 55.38,
+                  "w": 39.23,
+                  "h": 27.41
+                },
+                {
+                  "t": 47.29,
+                  "l": 5.38,
+                  "w": 46.92,
+                  "h": 6.33
+                },
+                {
+                  "t": 57.83,
+                  "l": 5.38,
+                  "w": 39.23,
+                  "h": 6.33
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            }
+          ],
+          "removed": [
+            {
+              "n": 28,
+              "title": "Your vocabulary test result",
+              "kind": "loader",
+              "file": "28.webp"
+            }
+          ]
+        },
+        "onboarding.ailearna.com/onboarding": {
+          "firstRun": false,
+          "comparedWith": "onboarding.ailearna.com/onboarding",
+          "prevDir": "funnels/learna/8c5e7e4aa4f9",
+          "prevSteps": 37,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 6,
+              "why": "text",
+              "prevFile": "06.webp",
+              "boxes": [
+                {
+                  "t": 15.66,
+                  "l": 5.38,
+                  "w": 85.38,
+                  "h": 6.33
+                },
+                {
+                  "t": 26.2,
+                  "l": 55.38,
+                  "w": 35.38,
+                  "h": 6.33
+                },
+                {
+                  "t": 36.75,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 18.37
+                },
+                {
+                  "t": 56.33,
+                  "l": 5.38,
+                  "w": 93.08,
+                  "h": 7.83
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "changed",
+              "prev": 34,
+              "why": "visual",
+              "prevFile": "34.webp",
+              "boxes": [
+                {
+                  "t": 2.11,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 13.86
+                },
+                {
+                  "t": 18.67,
+                  "l": 1.54,
+                  "w": 96.92,
+                  "h": 16.87
+                },
+                {
+                  "t": 36.75,
+                  "l": 5.38,
+                  "w": 89.23,
+                  "h": 27.41
+                },
+                {
+                  "t": 75.9,
+                  "l": 1.54,
+                  "w": 96.92,
+                  "h": 3.31
+                }
+              ]
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "same",
+              "prev": 35,
+              "why": "",
+              "prevFile": "35.webp"
+            },
+            {
+              "s": "same",
+              "prev": 36,
+              "why": "",
+              "prevFile": "36.webp"
+            },
+            {
+              "s": "same",
+              "prev": 37,
+              "why": "",
+              "prevFile": "37.webp"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "copymind": {
+      "ads": {
+        "active": 0,
+        "prevActive": 0,
+        "delta": 0,
+        "newInWindow": 0,
+        "newCreatives": 0
+      },
+      "links": [],
+      "funnels": {
+        "app.copymind.me/welcome-quiz/gender": {
+          "firstRun": false,
+          "comparedWith": "app.copymind.me/welcome-quiz/gender",
+          "prevDir": "funnels/copymind/2162dca161b4",
+          "prevSteps": 36,
+          "status": [
+            {
+              "s": "changed",
+              "prev": 1,
+              "why": "text",
+              "prevFile": "01.webp",
+              "boxes": [
+                {
+                  "t": 80.78,
+                  "l": 1.54,
+                  "w": 93.08,
+                  "h": 11.03
+                }
+              ]
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "same",
+              "prev": 8,
+              "why": "",
+              "prevFile": "08.webp"
+            },
+            {
+              "s": "same",
+              "prev": 9,
+              "why": "",
+              "prevFile": "09.webp"
+            },
+            {
+              "s": "same",
+              "prev": 10,
+              "why": "",
+              "prevFile": "10.webp"
+            },
+            {
+              "s": "same",
+              "prev": 11,
+              "why": "",
+              "prevFile": "11.webp"
+            },
+            {
+              "s": "same",
+              "prev": 12,
+              "why": "",
+              "prevFile": "12.webp"
+            },
+            {
+              "s": "same",
+              "prev": 13,
+              "why": "",
+              "prevFile": "13.webp"
+            },
+            {
+              "s": "same",
+              "prev": 14,
+              "why": "",
+              "prevFile": "14.webp"
+            },
+            {
+              "s": "same",
+              "prev": 15,
+              "why": "",
+              "prevFile": "15.webp"
+            },
+            {
+              "s": "same",
+              "prev": 16,
+              "why": "",
+              "prevFile": "16.webp"
+            },
+            {
+              "s": "same",
+              "prev": 17,
+              "why": "",
+              "prevFile": "17.webp"
+            },
+            {
+              "s": "same",
+              "prev": 18,
+              "why": "",
+              "prevFile": "18.webp"
+            },
+            {
+              "s": "same",
+              "prev": 19,
+              "why": "",
+              "prevFile": "19.webp"
+            },
+            {
+              "s": "same",
+              "prev": 20,
+              "why": "",
+              "prevFile": "20.webp"
+            },
+            {
+              "s": "same",
+              "prev": 21,
+              "why": "",
+              "prevFile": "21.webp"
+            },
+            {
+              "s": "same",
+              "prev": 22,
+              "why": "",
+              "prevFile": "22.webp"
+            },
+            {
+              "s": "same",
+              "prev": 23,
+              "why": "",
+              "prevFile": "23.webp"
+            },
+            {
+              "s": "same",
+              "prev": 24,
+              "why": "",
+              "prevFile": "24.webp"
+            },
+            {
+              "s": "same",
+              "prev": 25,
+              "why": "",
+              "prevFile": "25.webp"
+            },
+            {
+              "s": "same",
+              "prev": 26,
+              "why": "",
+              "prevFile": "26.webp"
+            },
+            {
+              "s": "same",
+              "prev": 27,
+              "why": "",
+              "prevFile": "27.webp"
+            },
+            {
+              "s": "same",
+              "prev": 28,
+              "why": "",
+              "prevFile": "28.webp"
+            },
+            {
+              "s": "same",
+              "prev": 29,
+              "why": "",
+              "prevFile": "29.webp"
+            },
+            {
+              "s": "same",
+              "prev": 30,
+              "why": "",
+              "prevFile": "30.webp"
+            },
+            {
+              "s": "same",
+              "prev": 31,
+              "why": "",
+              "prevFile": "31.webp"
+            },
+            {
+              "s": "same",
+              "prev": 32,
+              "why": "",
+              "prevFile": "32.webp"
+            },
+            {
+              "s": "same",
+              "prev": 33,
+              "why": "",
+              "prevFile": "33.webp"
+            },
+            {
+              "s": "same",
+              "prev": 34,
+              "why": "",
+              "prevFile": "34.webp"
+            },
+            {
+              "s": "same",
+              "prev": 35,
+              "why": "",
+              "prevFile": "35.webp"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "new"
+            },
+            {
+              "s": "new"
+            }
+          ],
+          "removed": [
+            {
+              "n": 36,
+              "title": "09",
+              "kind": "paywall",
+              "file": "36.webp"
+            }
+          ]
+        }
+      }
+    },
+    "simply-sing": {
+      "ads": {
+        "active": 35,
+        "prevActive": 78,
+        "delta": -43,
+        "newInWindow": 2,
+        "newCreatives": 2
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "join-sing.hellosimply.com/welcome?campaign_type=web_to_app&platform=iOS",
+          "ads": 30,
+          "prevAds": 30,
+          "first": "2026-11-03",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "join-sing.hellosimply.com/welcome?campaign_type=web_to_app&platform=iOS": {
+          "firstRun": false,
+          "comparedWith": "join-sing.hellosimply.com/welcome?campaign_type=web_to_app&platform=iOS",
+          "prevDir": "funnels/simply-sing/6f241d946bf3",
+          "prevSteps": 1,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            }
+          ],
+          "removed": []
+        },
+        "join-sing.hellosimply.com/start": {
+          "firstRun": false,
+          "comparedWith": "join-sing.hellosimply.com/start",
+          "prevDir": "funnels/simply-sing/228524b7bc31",
+          "prevSteps": 7,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 5,
+              "why": "text",
+              "prevFile": "05.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            }
+          ],
+          "removed": []
+        }
+      }
+    },
+    "yousician": {
+      "ads": {
+        "active": 17,
+        "prevActive": 32,
+        "delta": -15,
+        "newInWindow": 17,
+        "newCreatives": 13
+      },
+      "links": [
+        {
+          "status": "new",
+          "key": "yousician.com/holiday/guitar",
+          "ads": 17,
+          "first": "2026-12-09",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "yousician.com/black-friday/guitar",
+          "prevAds": 12,
+          "lastSeen": "2026-11-24",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "play.google.com/store/apps/details?id=com.yousician.yousician",
+          "prevAds": 11,
+          "lastSeen": "2026-11-24",
+          "store": true
+        },
+        {
+          "status": "removed",
+          "key": "itunes.apple.com/app/id959883039",
+          "prevAds": 7,
+          "lastSeen": "2026-11-24",
+          "store": true
+        }
+      ],
+      "funnels": {
+        "yousician.com/holiday/guitar": {
+          "firstRun": true,
+          "status": [
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            },
+            {
+              "s": "baseline"
+            }
+          ],
+          "removed": []
+        },
+        "yousician.com/": {
+          "firstRun": false,
+          "comparedWith": "yousician.com/",
+          "prevDir": "funnels/yousician/1c0c131f25e6",
+          "prevSteps": 9,
+          "status": [
+            {
+              "s": "changed",
+              "prev": 1,
+              "why": "text",
+              "prevFile": "01.webp",
+              "boxes": []
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "same",
+              "prev": 3,
+              "why": "",
+              "prevFile": "03.webp"
+            },
+            {
+              "s": "same",
+              "prev": 4,
+              "why": "",
+              "prevFile": "04.webp"
+            },
+            {
+              "s": "same",
+              "prev": 5,
+              "why": "",
+              "prevFile": "05.webp"
+            },
+            {
+              "s": "same",
+              "prev": 6,
+              "why": "",
+              "prevFile": "06.webp"
+            },
+            {
+              "s": "same",
+              "prev": 7,
+              "why": "",
+              "prevFile": "07.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 8,
+              "why": "text",
+              "prevFile": "08.webp",
+              "boxes": [
+                {
+                  "t": 57.07,
+                  "l": 1.54,
+                  "w": 96.92,
+                  "h": 37.02
+                }
+              ]
+            }
+          ],
+          "removed": [
+            {
+              "n": 9,
+              "title": "Start your 7-day free trial",
+              "kind": "paywall",
+              "file": "09.webp"
+            }
+          ]
+        }
+      }
+    },
+    "smartyme": {
+      "ads": {
+        "active": 186,
+        "prevActive": 245,
+        "delta": -59,
+        "newInWindow": 32,
+        "newCreatives": 9
+      },
+      "links": [
+        {
+          "status": "same",
+          "key": "start.smartymeapp.com/quiz",
+          "ads": 172,
+          "prevAds": 78,
+          "first": "2026-10-15",
+          "store": false
+        },
+        {
+          "status": "removed",
+          "key": "smartymeapp.onelink.me/gdRe?deep_link_value=smartyme-a20",
+          "prevAds": 27,
+          "lastSeen": "2026-11-25",
+          "store": true
+        }
+      ],
+      "funnels": {
+        "start.smartymeapp.com/quiz": {
+          "firstRun": false,
+          "comparedWith": "start.smartymeapp.com/quiz",
+          "prevDir": "funnels/smartyme/5353a564ba54",
+          "prevSteps": 10,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            }
+          ],
+          "removed": [
+            {
+              "n": 2,
+              "title": "Select your age",
+              "kind": "question",
+              "file": "02.webp"
+            },
+            {
+              "n": 3,
+              "title": "You've come to the right place!",
+              "kind": "social_proof",
+              "file": "03.webp"
+            },
+            {
+              "n": 4,
+              "title": "What do you want to get better at?",
+              "kind": "question",
+              "file": "04.webp"
+            },
+            {
+              "n": 5,
+              "title": "You're making progress already!",
+              "kind": "info",
+              "file": "05.webp"
+            },
+            {
+              "n": 6,
+              "title": "How do you feel about your communication skills?",
+              "kind": "question",
+              "file": "06.webp"
+            },
+            {
+              "n": 7,
+              "title": "Confidence starts here",
+              "kind": "info",
+              "file": "07.webp"
+            },
+            {
+              "n": 8,
+              "title": "What do you consider yourself?",
+              "kind": "question",
+              "file": "08.webp"
+            },
+            {
+              "n": 9,
+              "title": "High five, team extrovert!",
+              "kind": "info",
+              "file": "09.webp"
+            },
+            {
+              "n": 10,
+              "title": "What are your blockers to growth?",
+              "kind": "question",
+              "file": "10.webp"
+            }
+          ]
+        }
+      }
+    },
+    "simply-draw": {
+      "ads": {
+        "active": 0,
+        "prevActive": 6,
+        "delta": -6,
+        "newInWindow": 0,
+        "newCreatives": 0
+      },
+      "links": [
+        {
+          "status": "removed",
+          "key": "join-draw.hellosimply.com/start?flow=baw",
+          "prevAds": 6,
+          "lastSeen": "2026-10-14",
+          "store": false
+        }
+      ],
+      "funnels": {
+        "join-draw.hellosimply.com/start?flow=baw": {
+          "firstRun": false,
+          "comparedWith": "join-draw.hellosimply.com/start?flow=baw",
+          "prevDir": "funnels/simply-draw/ae1631c99eb6",
+          "prevSteps": 3,
+          "status": [
+            {
+              "s": "same",
+              "prev": 1,
+              "why": "",
+              "prevFile": "01.webp"
+            },
+            {
+              "s": "same",
+              "prev": 2,
+              "why": "",
+              "prevFile": "02.webp"
+            },
+            {
+              "s": "changed",
+              "prev": 3,
+              "why": "text",
+              "prevFile": "03.webp",
+              "boxes": []
+            }
+          ],
+          "removed": []
+        }
+      }
+    }
+  }
+}

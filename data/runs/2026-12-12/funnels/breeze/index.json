@@ -1,0 +1,25 @@
+{
+  "id": "breeze",
+  "name": "Breeze",
+  "geo": "US",
+  "skillsta": false,
+  "storeOnly": false,
+  "funnels": [
+    {
+      "key": "try-breeze.com/funnel/childhood",
+      "dir": "funnels/breeze/1e1f86ca9474",
+      "stop": "paywall",
+      "steps": 39,
+      "why": "ad",
+      "ads": 59
+    },
+    {
+      "key": "try-breeze.com/funnel/childhood_nontrial",
+      "dir": "funnels/breeze/21c8661d13b0",
+      "stop": "paywall",
+      "steps": 35,
+      "why": "ad",
+      "ads": 18
+    }
+  ]
+}

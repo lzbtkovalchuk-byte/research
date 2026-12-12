@@ -1,0 +1,25 @@
+{
+  "id": "yousician",
+  "name": "Yousician",
+  "geo": "US",
+  "skillsta": false,
+  "storeOnly": false,
+  "funnels": [
+    {
+      "key": "yousician.com/holiday/guitar",
+      "dir": "funnels/yousician/15ff8c6aa00a",
+      "stop": "paywall",
+      "steps": 10,
+      "why": "ad",
+      "ads": 17
+    },
+    {
+      "key": "yousician.com/",
+      "dir": "funnels/yousician/1c0c131f25e6",
+      "stop": "account_creation",
+      "steps": 8,
+      "why": "seed",
+      "ads": 0
+    }
+  ]
+}

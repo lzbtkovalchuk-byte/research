@@ -1,0 +1,90 @@
+18:02:35 answer memory: 795 answers from 5 earlier runs
+18:02:35 walking 14 apps, 3 at a time
+18:02:35 PROXY_UK: set, http://…:823
+18:02:35 PROXY_US: set, http://…:823
+18:02:35 → skillsta-vocal-2 getskillnow.com/quiz
+18:02:35 → skillsta-vocal-scanner getskillnow.com/quiz/voice_assessment/voice_assessment
+18:02:35 → skillsta-drawing start.getskillnow.com/quiz
+18:02:36 skillsta-drawing proxy US: exit country unknown
+18:02:36 skillsta-vocal-2 proxy US: exit country unknown
+18:02:36 skillsta-vocal-scanner proxy US: exit country unknown
+18:11:11 ✓ skillsta-vocal-scanner 31 screens, stop=paywall, 516s
+18:11:11 → breeze try-breeze.com/funnel/childhood
+18:11:12 breeze proxy US: exit country unknown
+18:12:39 ✓ skillsta-vocal-2 33 screens, stop=email_loop, 604s
+18:12:39 → simply-piano join-piano.hellosimply.com/start#child
+18:12:40 simply-piano proxy US: exit country unknown
+18:12:57 ✓ skillsta-drawing 34 screens, stop=email_loop, 621s
+18:12:57 → memoryos start.memoryos.com/new-h2?mos_cfg=spanish
+18:12:57 memoryos proxy US: exit country unknown
+18:21:37 ✓ breeze 39 screens, stop=paywall, 626s
+18:21:37 → breeze try-breeze.com/funnel/childhood_nontrial
+18:21:38 breeze proxy US: exit country unknown
+18:22:53 simply-piano popup "Welcome Freebie!" → close button
+18:22:56 simply-piano paywall without prices yet, waiting up to 60s for the plans
+18:23:58 simply-piano plans did not load
+18:23:58 simply-piano plans did not load through the proxy, retrying without it
+18:25:37 ✓ memoryos 32 screens, stop=stuck, 760s
+18:25:37 → memoryos start.memoryos.com/new-h2?thm=light
+18:25:37 memoryos proxy US: exit country unknown
+18:30:39 ✓ breeze 35 screens, stop=paywall, 542s
+18:30:39 → chillio quiz.get-chillio.app/qs/cleaning-game
+18:30:40 chillio proxy US: exit country unknown
+18:33:51 simply-piano popup "Welcome Freebie!" → close button
+18:33:56 simply-piano retry without proxy: stop=paywall
+18:33:56 ✓ simply-piano 31 screens, stop=paywall, 1277s
+18:33:56 → simply-piano join-piano.hellosimply.com/start#adult
+18:33:57 simply-piano proxy US: exit country unknown
+18:37:49 memoryos plus-address rejected, retrying with yelyza.v.etabazyla@gmail.com
+18:39:04 ✓ memoryos 35 screens, stop=paywall, 807s
+18:39:04 → learna onboarding.ailearna.com/onboarding-x5j8n9p2k7m4
+18:39:07 learna proxy US: exit country unknown
+18:40:08 ✓ chillio 37 screens, stop=stuck+paywall_direct, 569s
+18:40:08 → chillio quiz.get-chillio.app/qs/cleaning-game-es
+18:40:08 chillio proxy US: exit country unknown
+18:43:53 simply-piano popup "Welcome Freebie!" → close button
+18:43:57 simply-piano paywall without prices yet, waiting up to 60s for the plans
+18:44:58 simply-piano plans did not load
+18:44:58 simply-piano plans did not load through the proxy, retrying without it
+18:49:03 ✓ learna 31 screens, stop=paywall, 599s
+18:49:03 → learna onboarding.ailearna.com/onboarding
+18:49:04 learna proxy US: exit country unknown
+18:54:08 chillio time limit (14 min) reached, closing
+18:54:15 ✓ chillio 36 screens, stop=timeout, 847s
+18:54:15 → copymind app.copymind.me/welcome-quiz/gender
+18:54:16 copymind proxy GB: exit country unknown
+18:55:06 simply-piano popup "Welcome Freebie!" → close button
+18:55:10 simply-piano retry without proxy: stop=paywall
+18:55:10 ✓ simply-piano 32 screens, stop=paywall, 1274s
+18:55:10 → simply-piano join-piano.hellosimply.com/bundle-quiz#child
+18:55:10 simply-piano proxy US: exit country unknown
+18:59:52 ✓ learna 39 screens, stop=paywall, 649s
+18:59:52 → simply-sing join-sing.hellosimply.com/welcome?campaign_type=web_to_app&platform=iOS
+18:59:55 simply-sing proxy US: exit country unknown
+19:04:30 ✓ simply-piano 20 screens, stop=stuck, 561s
+19:04:30 → simply-piano join-piano.hellosimply.com/bundle-quiz#adult
+19:04:31 simply-piano proxy US: exit country unknown
+19:04:38 ✓ simply-sing 1 screens, stop=stuck, 286s
+19:04:38 → simply-sing join-sing.hellosimply.com/start
+19:04:39 simply-sing proxy US: exit country unknown
+19:06:29 ✓ copymind 38 screens, stop=paywall, 734s
+19:06:29 → yousician yousician.com/holiday/guitar
+19:06:30 yousician proxy US: exit country unknown
+19:08:46 yousician signed up as yelyzavetabazyla+fw2612121802yousician1@gmail.com
+19:08:53 ✓ yousician 10 screens, stop=paywall, 143s
+19:08:53 → yousician yousician.com/
+19:08:53 yousician proxy US: exit country unknown
+19:09:08 ✓ simply-sing 7 screens, stop=stuck, 270s
+19:09:08 → smartyme start.smartymeapp.com/quiz
+19:09:09 smartyme proxy US: exit country unknown
+19:10:34 ✓ smartyme 1 screens, stop=stuck, 86s
+19:10:34 → simply-draw join-draw.hellosimply.com/start?flow=baw
+19:10:35 simply-draw proxy US: exit country unknown
+19:10:50 yousician signed up as yelyzavetabazyla+fw2612121802yousician11@gmail.com
+19:11:45 ✓ simply-piano 20 screens, stop=paywall, 435s
+19:12:01 ✓ yousician 8 screens, stop=account_creation, 189s
+19:12:03 simply-draw paywall without prices yet, waiting up to 60s for the plans
+19:13:04 simply-draw plans did not load
+19:13:04 simply-draw plans did not load through the proxy, retrying without it
+19:14:11 simply-draw retry without proxy: stop=paywall
+19:14:11 ✓ simply-draw 3 screens, stop=paywall, 216s
