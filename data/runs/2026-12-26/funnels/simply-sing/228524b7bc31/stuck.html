@@ -1,0 +1,480 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+    <meta charset="utf-8">
+    <meta name="simply.com.joytunes" content="%REACT_APP_VERSION%">
+    <title>Simply Sing</title>
+    <script>
+      window.dataLayer = window.dataLayer || []
+
+      function OptanonWrapper() {
+        var consentCategories = window.OnetrustActiveGroups
+        console.log('OneTrust consent categories:', consentCategories)
+        if (typeof consentCategories === 'undefined') {
+          // OneTrust not loaded at all; load all scripts.
+          loadAnalyticsScripts()
+          loadMarketingScripts()
+        } else {
+          // OneTrust is loaded; respect user choices.
+          if (consentCategories.includes('C0002')) {
+            console.log('analytics')
+            loadAnalyticsScripts()
+          }
+
+          if (consentCategories.includes('C0004')) {
+            console.log('marketing')
+            loadMarketingScripts()
+          }
+        }
+
+        // DOM manipulations, only if banner actually present:
+        var bannerExists = document.getElementById('onetrust-banner-sdk')
+        if (bannerExists) {
+          var acceptBtn = document.getElementById('onetrust-accept-btn-handler')
+          var declineBtn = document.getElementById('onetrust-reject-all-handler')
+          var cookieSettingsBtn = document.getElementById('onetrust-pc-btn-handler')
+          var btnContainer = document.getElementById('onetrust-button-group')
+          var cookie = document.getElementById('ot-floating-button__open')
+          if (cookie) {
+            cookie.remove()
+          }
+          btnContainer.append(acceptBtn, cookieSettingsBtn, declineBtn)
+        }
+      }
+
+      function loadAnalyticsScripts() {
+        // Load Hotjar after window load if consent is given
+        window.addEventListener('load', function () {
+          ;(function (h, o, t, j, a, r) {
+            h.hj =
+              h.hj ||
+              function () {
+                ;(h.hj.q = h.hj.q || []).push(arguments)
+              }
+            h._hjSettings = { hjid: 5246639, hjsv: 6 }
+            a = o.getElementsByTagName('head')[0]
+            r = o.createElement('script')
+            r.async = 1
+            r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv
+            a.appendChild(r)
+          })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=')
+        })
+        // Google Tag Manager
+        ;(function (w, d, s, l, i) {
+          w[l] = w[l] || []
+          w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
+          var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != 'dataLayer' ? '&l=' + l : ''
+          j.async = true
+          j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+          f.parentNode.insertBefore(j, f)
+        })(window, document, 'script', 'dataLayer', 'GTM-P9PQPMM')
+
+        // Bing Analytics
+        ;(function (w, d, t, r, u) {
+          var f, n, i
+          ;((w[u] = w[u] || []),
+            (f = function () {
+              var o = { ti: '137018616' }
+              ;((o.q = w[u]), (w[u] = new UET(o)), w[u].push('pageLoad'))
+            }),
+            (n = d.createElement(t)),
+            (n.src = r),
+            (n.async = 1),
+            (n.onload = n.onreadystatechange =
+              function () {
+                var s = this.readyState
+                ;(s && s !== 'loaded' && s !== 'complete') || (f(), (n.onload = n.onreadystatechange = null))
+              }),
+            (i = d.getElementsByTagName(t)[0]),
+            i.parentNode.insertBefore(n, i))
+        })(window, document, 'script', '//bat.bing.com/bat.js', 'uetq')
+      }
+
+      function loadMarketingScripts() {
+        // Facebook Pixel
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return
+          n = f.fbq = function () {
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+          }
+          if (!f._fbq) f._fbq = n
+          n.push = n
+          n.loaded = !0
+          n.version = '2.0'
+          n.queue = []
+          t = b.createElement(e)
+          t.async = !0
+          t.src = v
+          s = b.getElementsByTagName(e)[0]
+          s.parentNode.insertBefore(t, s)
+        })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js')
+        fbq('init', '1058763372622487')
+        fbq('track', 'PageView')
+
+        // TikTok Analytics
+        !(function (w, d, t) {
+          w.TiktokAnalyticsObject = t
+          var ttq = (w[t] = w[t] || [])
+          ;((ttq.methods = [
+            'page',
+            'track',
+            'identify',
+            'instances',
+            'debug',
+            'on',
+            'off',
+            'once',
+            'ready',
+            'alias',
+            'group',
+            'enableCookie',
+            'disableCookie'
+          ]),
+            (ttq.setAndDefer = function (t, e) {
+              t[e] = function () {
+                t.push([e].concat(Array.prototype.slice.call(arguments, 0)))
+              }
+            }))
+          for (var i = 0; i < ttq.methods.length; i++) ttq.setAndDefer(ttq, ttq.methods[i])
+          ;((ttq.instance = function (t) {
+            for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++) ttq.setAndDefer(e, ttq.methods[n])
+            return e
+          }),
+            (ttq.load = function (e, n) {
+              var i = 'https://analytics.tiktok.com/i18n/pixel/events.js'
+              ;((ttq._i = ttq._i || {}),
+                (ttq._i[e] = []),
+                (ttq._i[e]._u = i),
+                (ttq._t = ttq._t || {}),
+                (ttq._t[e] = +new Date()),
+                (ttq._o = ttq._o || {}),
+                (ttq._o[e] = n || {}))
+              n = document.createElement('script')
+              ;((n.type = 'text/javascript'), (n.async = !0), (n.src = i + '?sdkid=' + e + '&lib=' + t))
+              e = document.getElementsByTagName('script')[0]
+              e.parentNode.insertBefore(n, e)
+            }))
+
+          ttq.load('CN5KTDRC77U0CFANVLC0')
+          ttq.page()
+        })(window, document, 'ttq')
+
+        // AppLovin / Axon Pixel
+        var AXON_EVENT_KEY = '92bf5d97-5ab5-4d2d-ac5d-5c0013eb128c'
+        !(function (e, r) {
+          var t = ['https://s.axon.ai/pixel.js', 'https://res4.applovin.com/p/l/loader.iife.js']
+          if (!e.axon) {
+            var a = (e.axon = function () {
+              a.performOperation ? a.performOperation.apply(a, arguments) : a.operationQueue.push(arguments)
+            })
+            a.operationQueue = []
+            a.ts = Date.now()
+            a.eventKey = AXON_EVENT_KEY
+            for (var n = r.getElementsByTagName('script')[0], o = 0; o < t.length; o++) {
+              var i = r.createElement('script')
+              i.async = true
+              i.src = t[o]
+              n.parentNode.insertBefore(i, n)
+            }
+          }
+        })(window, document)
+
+        axon('init')
+        axon('track', 'page_view', {
+          page_url: window.location.href,
+          page_title: document.title
+        })
+      }
+
+      // Dynamically load OneTrust with env-specific domain ID
+      ;(function () {
+        //TODO: uncomment this and comment the rest if data is not sent to facebook/google
+        // loadAnalyticsScripts()
+        // loadMarketingScripts()
+        var script = document.createElement('script')
+        script.setAttribute('charset', 'UTF-8')
+        script.src = 'https://cdn.cookielaw.org/scripttemplates/otSDKStub.js'
+
+        var domainId = window.location.hostname.includes('stg')
+          ? '01920943-9c5c-70a2-bad7-80fd27f4780c'
+          : '0192093a-44ba-70d8-83c3-912f8b409424' // production ID
+
+        script.setAttribute('data-domain-script', domainId)
+        document.head.appendChild(script)
+      })()
+    </script><script charset="UTF-8" src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-domain-script="0192093a-44ba-70d8-83c3-912f8b409424"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Start Today — With Simply Sing, you’ll feel confident singing the songs you love. If you've ever felt that singing well was beyond your reach, that changes now.​ Believing you can starts here.">
+
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/simply-icon-256.png">
+    <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/favicon.ico"><script defer="" src="/static/js/lib-react.b985cf7e.js"></script><script defer="" src="/static/js/lib-router.1a6c9c54.js"></script><script defer="" src="/static/js/413.a352fabc.js"></script><script defer="" src="/static/js/index.d3b82b7e.js"></script><link href="/static/css/index.84cdf855.css" rel="stylesheet"><style type="text/css">.lf-progress {
+  -webkit-appearance: none;
+  -moz-apperance: none;
+  width: 100%;
+  /* margin: 0 10px; */
+  height: 4px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.lf-progress:focus {
+  outline: none;
+  border: none;
+}
+.lf-progress::-moz-range-track {
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+}
+.lf-progress::-webkit-slider-thumb {
+  -webkit-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-moz-range-thumb {
+  -moz-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-ms-track {
+  width: 100%;
+  height: 3px;
+  cursor: pointer;
+  background: transparent;
+  border-color: transparent;
+  color: transparent;
+}
+.lf-progress::-ms-fill-lower {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-fill-upper {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-thumb {
+  border: 0;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress:focus::-ms-fill-lower {
+  background: #ccc;
+}
+.lf-progress:focus::-ms-fill-upper {
+  background: #ccc;
+}
+.lf-player-container :focus {
+  outline: 0;
+}
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-player-btn-container {
+  display: flex;
+  align-items: center;
+}
+.lf-player-btn {
+  cursor: pointer;
+  fill: #999;
+  width: 14px;
+}
+
+.lf-player-btn.active {
+  fill: #555;
+}
+
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  background-color: #ffffff;
+  opacity: 1;
+
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+  padding: 10px;
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-arrow {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  bottom: -9px;
+  border-style: solid;
+  border-width: 10px 10px 0px 10px;
+}
+
+.lf-left-align,
+.lf-left-align .lfarrow {
+  left: 0;
+  right: unset;
+}
+
+.lf-right-align,
+.lf-right-align .lf-arrow {
+  right: 0;
+  left: unset;
+}
+
+.lf-text-input {
+  border: 1px #ccc solid;
+  border-radius: 5px;
+  padding: 3px;
+  width: 60px;
+  margin: 0;
+}
+
+.lf-color-picker {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 90px;
+}
+
+.lf-color-selectors {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lf-color-component {
+  display: flex;
+  flex-direction: row;
+  font-size: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.lf-color-component strong {
+  width: 40px;
+}
+
+.lf-color-component input[type='range'] {
+  margin: 0 0 0 10px;
+}
+
+.lf-color-component input[type='number'] {
+  width: 50px;
+  margin: 0 0 0 10px;
+}
+
+.lf-color-preview {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 5px;
+}
+
+.lf-preview {
+  height: 60px;
+  width: 60px;
+}
+
+.lf-popover-snapshot {
+  width: 150px;
+}
+.lf-popover-snapshot h5 {
+  margin: 5px 0 10px 0;
+  font-size: 0.75rem;
+}
+.lf-popover-snapshot a {
+  display: block;
+  text-decoration: none;
+}
+.lf-popover-snapshot a:before {
+  content: '⥼';
+  margin-right: 5px;
+}
+.lf-popover-snapshot .lf-note {
+  display: block;
+  margin-top: 10px;
+  color: #999;
+}
+.lf-player-controls > div {
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.lf-player-controls > div:first-child {
+  margin-left: 0px;
+}
+.lf-player-controls > div:last-child {
+  margin-right: 0px;
+}
+</style><script src="https://js.stripe.com/v3"></script><style data-styled="active" data-styled-version="6.1.19"></style><script src="https://www.googletagmanager.com/gtag/js?l=dataLayer&amp;id=G-1PQ89KNF62" async=""></script><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style><style type="text/css">#onetrust-consent-sdk,#onetrust-banner-sdk,.cky-consent-container,#CybotCookiebotDialog,#usercentrics-root,.cc-window,[id*="cookie-banner" i],[class*="cookie-banner" i],[aria-label*="cookie" i][role="dialog"]{display:none!important}</style></head>
+  <body style="">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-P9PQPMM"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    
+    <script>
+      window.singPrimaryReady = new Promise(function (resolve) {
+        var settled = false
+        var timer = setTimeout(function () {
+          window.getIPData()
+        }, 4000)
+        window.getIPData = function (json) {
+          if (settled) return
+          settled = true
+          clearTimeout(timer)
+          window.IPData = json
+          resolve()
+        }
+      })
+    </script>
+
+    <script async="" onload="window.getIPData()" onerror="window.getIPData()" type="application/javascript" src="https://api.ipdata.co?api-key=52a19cb5c19c8b6f44f87215bfcac4c668fea59f8cfef99f43a5d9fd&amp;callback=getIPData"></script>
+    
+
+    <div id="root" style=""><div class="stepLayout-J8TJTy bgThemePurple-IoQFlE"><div class="layoutWrapper-un_g9e ready-L4l2eR"><div class="scrollableContainer-uulvMf"><header class="header-pc7nS6"><div><div class="sc-bRKDuR iazLlY"><span percent="0.22000000000000003" class="sc-hvigdm gKsCEn"></span></div><button class="sc-fhHczv UBwLq"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNC4yODY4IDE3LjU5NDVDMTMuNzQ2MSAxOC4xMzUyIDEyLjg2OTQgMTguMTM1MiAxMi4zMjg3IDE3LjU5NDVMNy43MTMzMSAxMi45NzkxQzcuMTcyNTkgMTIuNDM4MyA3LjE3MjU5IDExLjU2MTcgNy43MTMzMSAxMS4wMjA5TDEyLjMyODcgNi40MDU1NEMxMi44Njk0IDUuODY0ODIgMTMuNzQ2MSA1Ljg2NDgyIDE0LjI4NjggNi40MDU1NEMxNC44Mjc2IDYuOTQ2MjcgMTQuODI3NiA3LjgyMjk2IDE0LjI4NjggOC4zNjM2OUwxMC42NTA1IDEyTDE0LjI4NjggMTUuNjM2M0MxNC44Mjc2IDE2LjE3NyAxNC44Mjc2IDE3LjA1MzcgMTQuMjg2OCAxNy41OTQ1WiIgZmlsbD0iI0YzRjBERiIgc3Ryb2tlPSIjRjNGMERGIiBzdHJva2Utd2lkdGg9IjAuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=" alt="back"></button></div></header><div class="contentContainer-Rjt7Bb content-uKh40s fadeInActive-RvouTV" style="padding-bottom: 0px;"><div class="beat-mGNBO7"><h2>What best describes your voice?</h2><div class="contentContainer-t2CaHv"><div class="paragraphsContainer-hhzX95"><p>Gender can influence where your voice naturally sits</p></div><div class="bulletsContainer-UH7VEa hidden-spqpQU"></div><div class="hidden-spqpQU"></div><div class="answersContainer-LkvwOE"><div class="multiChoiceGroup-K7shDd"><button class="choiceButton-fprQGR" data-cfw="c0"><span class="verticalAlignText-xR6lkM">Female voice</span></button><button class="choiceButton-fprQGR" data-cfw="c1"><span class="verticalAlignText-xR6lkM">Male voice</span></button></div></div><div class="multiSelectionContainer-kr9bZ_ hidden-spqpQU"><div class="container-mkMqGR"></div></div></div></div></div></div></div></div></div></body></html>

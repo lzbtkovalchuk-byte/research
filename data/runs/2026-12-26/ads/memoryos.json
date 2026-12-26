@@ -1,0 +1,136 @@
+{
+  "id": "memoryos",
+  "name": "MemoryOS",
+  "geo": "US",
+  "collected": "2026-12-26",
+  "windowStart": "2026-12-12",
+  "sources": [
+    {
+      "type": "domain",
+      "value": "memoryos.com",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&search_type=keyword_unordered&q=memoryos.com",
+      "results": 250,
+      "parsed": 30,
+      "kept": 4
+    }
+  ],
+  "ads": [
+    {
+      "id": "1593376429474392",
+      "started": "Dec 20, 2026",
+      "versions": 2,
+      "page": "memoryOS",
+      "body": "Un entrenador personal para tu memoria, en solo 5 minutos al día 🧠💪🏻",
+      "caption": null,
+      "headline": "",
+      "cta": "",
+      "video": false,
+      "link": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+      "startedISO": "2026-12-20",
+      "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+      "store": false
+    },
+    {
+      "id": "2298895507350782",
+      "started": "Dec 18, 2026",
+      "versions": 4,
+      "page": "memoryOS",
+      "body": "Un coach personnel pour votre mémoire – en 5 minutes par jour 🧠💪🏻",
+      "caption": null,
+      "headline": "",
+      "cta": "",
+      "video": false,
+      "link": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+      "startedISO": "2026-12-18",
+      "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+      "store": false
+    },
+    {
+      "id": "1197308209499582",
+      "started": "Dec 18, 2026",
+      "versions": 3,
+      "page": "memoryOS",
+      "body": "Un coach personnel pour votre mémoire – en 5 minutes par jour 🧠💪🏻",
+      "caption": null,
+      "headline": "",
+      "cta": "",
+      "video": false,
+      "link": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+      "startedISO": "2026-12-18",
+      "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+      "store": false
+    },
+    {
+      "id": "1171462161957313",
+      "started": "Dec 23, 2026",
+      "versions": 2,
+      "page": "memoryOS",
+      "body": "A personal trainer for your memory – in 5 minutes a day 🧠💪🏻",
+      "caption": null,
+      "headline": "",
+      "cta": "",
+      "video": false,
+      "link": "https://start.memoryos.com/new-h2?thm=light",
+      "startedISO": "2026-12-23",
+      "key": "start.memoryos.com/new-h2?thm=light",
+      "store": false
+    }
+  ],
+  "landing": {
+    "start.memoryos.com/new-h2?mos_cfg=spanish": {
+      "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+      "sample": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+      "store": false,
+      "ads": 9,
+      "creatives": 3,
+      "first": "2026-12-18",
+      "last": "2026-12-20",
+      "adIds": [
+        "1593376429474392",
+        "2298895507350782",
+        "1197308209499582"
+      ],
+      "shot": "memoryos-be51741c2652.webp",
+      "shotAd": "1593376429474392"
+    },
+    "start.memoryos.com/new-h2?thm=light": {
+      "key": "start.memoryos.com/new-h2?thm=light",
+      "sample": "https://start.memoryos.com/new-h2?thm=light",
+      "store": false,
+      "ads": 2,
+      "creatives": 1,
+      "first": "2026-12-23",
+      "last": "2026-12-23",
+      "adIds": [
+        "1171462161957313"
+      ],
+      "shot": "memoryos-7488926e110a.webp",
+      "shotAd": "1171462161957313"
+    }
+  },
+  "pageIds": {
+    "memoryOS": "107666117414750",
+    "Brian Calloway": "1174831152374584"
+  },
+  "top": {
+    "id": "1593376429474392",
+    "started": "Dec 20, 2026",
+    "versions": 2,
+    "page": "memoryOS",
+    "body": "Un entrenador personal para tu memoria, en solo 5 minutos al día 🧠💪🏻",
+    "caption": null,
+    "headline": "",
+    "cta": "",
+    "video": false,
+    "link": "https://start.memoryos.com/new-h2?mos_cfg=spanish",
+    "startedISO": "2026-12-20",
+    "key": "start.memoryos.com/new-h2?mos_cfg=spanish",
+    "store": false,
+    "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&search_type=keyword_unordered&q=memoryos.com&sort_data[direction]=desc&sort_data[mode]=total_impressions",
+    "shot": "memoryos-top.webp"
+  },
+  "activeEstimate": 4,
+  "parsedCreatives": 4,
+  "newInWindow": 11,
+  "newCreativesInWindow": 4
+}

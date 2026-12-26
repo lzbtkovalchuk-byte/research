@@ -1,0 +1,140 @@
+{
+  "url": "https://account.yousician.com/gift?utm_medium=display&utm_source=facebook&utm_campaign=Yousician_AWS_META_ADV _Web_Multi_T1T2T3_20261221_GiftCards-2026",
+  "key": "account.yousician.com/gift",
+  "why": "ad",
+  "ads": 1,
+  "adShot": "yousician-867a7379fa4a.webp",
+  "adId": "1154188114117004",
+  "dir": "funnels/yousician/867a7379fa4a",
+  "stop": "paywall",
+  "proxied": true,
+  "email": "yelyzavetabazyla+fw2612260945yousician11@gmail.com",
+  "emailNote": null,
+  "signedUp": "yelyzavetabazyla+fw2612260945yousician11@gmail.com",
+  "restartUrl": null,
+  "finalUrl": "https://account.yousician.com/plans?flow=holiday-site",
+  "exitCountry": null,
+  "retriedWithoutProxy": false,
+  "steps": [
+    {
+      "n": 1,
+      "file": "01.webp",
+      "url": "https://account.yousician.com/gift?utm_medium=display&utm_source=facebook&utm_campaign=Yousician_AWS_META_ADV%20_Web_Multi_T1T2T3_20261221_GiftCards-2026",
+      "path": "/gift",
+      "title": "profile",
+      "kind": "question",
+      "text": "Download\nHelp\nLanguages\nchevron_down\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nPortuguês\nРусский\n日本語\n简体中文\n繁體中文\nprofile\nLogin",
+      "textHash": "cf30ec5b3cab",
+      "dhash": "1100010000000010000000000000000000010000000000000000000000000000",
+      "h": 892,
+      "prices": [],
+      "action": {
+        "answerSource": "default",
+        "opt": "Download"
+      }
+    },
+    {
+      "n": 2,
+      "file": "02.webp",
+      "url": "https://account.yousician.com/gift?utm_medium=display&utm_source=facebook&utm_campaign=Yousician_AWS_META_ADV%20_Web_Multi_T1T2T3_20261221_GiftCards-2026",
+      "path": "/gift",
+      "title": "Music is a gift",
+      "kind": "info",
+      "text": "Download\nHelp\nLanguages\nchevron_down\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nPortuguês\nРусский\n日本語\n简体中文\n繁體中文\nprofile\nLogin\nHoliday Offer\nMusic is a gift\nInspire your friends and family to take the first step of their musical journey with interactive lessons.\n37% off\n12 months\n$8.33 / month\n$99.99\n$159.99\n3 months\n$19.99 / month\n$59.99\n1 month\n$29.99 / month\n$29.99\nCreate your gift card\nOne-time payment. No auto-renewal, nothing to cancel.\n4.6\nApp Store\nHow it works\nCustomize\nChoose how many months to give, pick a card and add your message.\nPay once\nA one-time payment. You get a receipt and the gift card by email.\nWe deliver it\nBy email, right away or on the day you choose. They redeem it in a few taps.\nCreate your gift card\nThe perfect gift for every occasion\nBirthdays, holidays or just because. Pick a card that fits the moment.\nCreate your gift card\nWhat they'll get with Premium+\n10,000+ songs and lessons\nTheir favorite songs, plus lessons and exercises for every level.\n5 instruments\nGuitar, piano, ukulele, bass and singing in one app.\nExclusive courses\nTips and performances from musicians like Jason Mraz, Juanes and Metallica.\nCreate your gift card\nLoved by gift givers\nGot Premium+ for my 9-year-old after she kept asking for piano lessons. I thought she'd lose interest in a week. Instead I'm the one telling her it's time to stop and go to bed.\nLaura M., 41\nGave it to their daughter\nCheaper than one month of private lessons, and my partner can practise whenever suits him. ",
+      "textHash": "ca867813c23b",
+      "dhash": "0111100101100011010100010111100101111101011100010101010101001100",
+      "h": 5662,
+      "prices": [
+        "$8.33",
+        "$99.99",
+        "$159.99",
+        "$19.99",
+        "$59.99",
+        "$29.99"
+      ],
+      "action": {
+        "answerSource": "default",
+        "opt": "Download"
+      }
+    },
+    {
+      "n": 3,
+      "file": "03.webp",
+      "url": "https://account.yousician.com/register?continue=%2Fdownload",
+      "path": "/register",
+      "title": "eye",
+      "kind": "account",
+      "text": "Languages\nchevron_down\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nPortuguês\nРусский\n日本語\n简体中文\n繁體中文\nSign up with Apple\nor\nEmail address\nPassword\neye\nThe password must be at least 8 characters.\nCreate account\nBy using our service, you agree with our Terms of Service, CCPA Notice and Privacy Notice that details what personal data we collect and use to provide you with the best learning experience. You can manage your choices in Cookie Preferences.\nAlready have an account?\nLog in",
+      "textHash": "92d95eeeab1a",
+      "dhash": "1101010011010100110001000000000101100001011010010100010101110001",
+      "h": 909,
+      "prices": [],
+      "action": {
+        "signup": true,
+        "cta": "繁體中文"
+      }
+    },
+    {
+      "n": 4,
+      "file": "04.webp",
+      "url": "https://account.yousician.com/download",
+      "path": "/download",
+      "title": "Download Yousician and start playing",
+      "kind": "question",
+      "text": "Go premium\nHelp\nLanguages\nchevron_down\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nPortuguês\nРусский\n日本語\n简体中文\n繁體中文\nMy account\nchevron_down\nMy account\nBuy a gift card\nRedeem gift card\nLogout\nDownload Yousician and start playing\nEnjoy playing your favorite instrument anytime, anywhere!\nGuitar, Bass, and Singing\nPiano\nUkulele\nThank you for signing up\nMake sure you download Yousician for your device. Click here to download the app.\nStep 1\nDownload Yousician\nStep 2\nInstall the app\nStep 3\nLog in to your account\nStep 4\nStart playing!\nTerms of Service\nPrivacy Policy\nCalifornia Privacy Notice\nCookie Preferences\n© Yousician Oy 2026",
+      "textHash": "1d2784ac3c41",
+      "dhash": "0001100011100000110011000111000011110000011100000011000011001100",
+      "h": 1534,
+      "prices": [],
+      "action": {
+        "cta": "Go premium"
+      }
+    },
+    {
+      "n": 5,
+      "file": "05.webp",
+      "url": "https://account.yousician.com/plans?flow=holiday-site",
+      "path": "/plans",
+      "title": "Save 78% with our Holiday Deal",
+      "kind": "paywall",
+      "text": "Help\nLanguages\nchevron_down\nEnglish\nFrançais\nDeutsch\nEspañol\nItaliano\nPortuguês\nРусский\n日本語\n简体中文\n繁體中文\nMy account\nchevron_down\nMy account\nBuy a gift card\nRedeem gift card\nLogout\nSave 78% with our Holiday Deal\nThe deal is on yearly plans.\nMonthly\nYearly\nSave 75%\nLimited offer\ncheckmark\n12 months\nPremium+\n1 account\n$89.90\n$359.88*\nSave 75%\nOnly $7.49 a month\nLimited offer\n12 months\nPremium+ Family\n4 accounts\n$118.00\n$539.88*\nSave 78%\nOnly $9.83 a month\n12 months\nPremium\n1 account\n$89.99\n14-day money-back guarantee\n*Price compared to the total cost of recurring 1-month subscription over 12 months. Renews at $159.99. Cancel anytime.\nCompare plans\nLimited offer\nLimited offer\nGuided learning path\tcheckmark\tcheckmark\tcheckmark\nAccess across your devices\tcheckmark\tcheckmark\tcheckmark\nLessons for all levels\tcheckmark\tcheckmark\tcheckmark\nFun weekly challenges\tcheckmark\tcheckmark\tcheckmark\nUnlimited lesson time with progress tracking\tcheckmark\tcheckmark\tcheckmark\nAccess to learn all 5 instruments\t\tcheckmark\tcheckmark\n10,000+ lessons & popular songs\t\tcheckmark\tcheckmark\nA personal account for 4 family members\t\t\tcheckmark\nPersonal progress tracking for each family member\t\t\tcheckmark\n4.6\nApp Store\nFrequently asked questions\nWhat is Yousician?\nAs the largest music educator in the world, Yousician has helped over 25 million people in 154 countries learn guitar, bass, piano, ukulele, and vocals. Boasting thousands of teacher-crafted lessons, exercises, and songs, Yousician makes achieving your",
+      "textHash": "9c815e2d8827",
+      "dhash": "0011001100010111001100010001110100001101001111010100110101001101",
+      "h": 4140,
+      "prices": [
+        "$89.90",
+        "$359.88",
+        "$7.49",
+        "$118.00",
+        "$539.88",
+        "$9.83",
+        "$89.99",
+        "$159.99"
+      ]
+    }
+  ],
+  "features": {
+    "totalSteps": 5,
+    "stop": "paywall",
+    "emailStep": null,
+    "paywallStep": 5,
+    "questions": 2,
+    "socialProof": 0,
+    "popups": 0,
+    "loader": false,
+    "prices": [
+      "$89.90",
+      "$359.88",
+      "$7.49",
+      "$118.00",
+      "$539.88",
+      "$9.83",
+      "$89.99",
+      "$159.99"
+    ],
+    "discount": "78",
+    "timer": false,
+    "trial": false,
+    "moneyBack": true
+  }
+}

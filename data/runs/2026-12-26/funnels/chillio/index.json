@@ -1,0 +1,25 @@
+{
+  "id": "chillio",
+  "name": "Chillio",
+  "geo": "US",
+  "skillsta": false,
+  "storeOnly": false,
+  "funnels": [
+    {
+      "key": "quiz.get-chillio.app/qs/cleaning-game",
+      "dir": "funnels/chillio/32c02a42bd3b",
+      "stop": "stuck+paywall_direct",
+      "steps": 37,
+      "why": "ad",
+      "ads": 33
+    },
+    {
+      "key": "quiz.get-chillio.app/qs/cleaning-game-base",
+      "dir": "funnels/chillio/4e2c2a267918",
+      "stop": "stuck+paywall_direct",
+      "steps": 37,
+      "why": "ad",
+      "ads": 2
+    }
+  ]
+}
