@@ -1,0 +1,821 @@
+{
+ "headline": "Skillsta purchases fell from 36 to 5 in 12–25 Dec: Vocal 2.0 got only 93 quiz starts (was 20,594) and no emails, Scanner made 3 purchases (was 21) and Drawing 2 (was 6) even though Drawing quiz starts rose 47%; among competitors Yousician swapped its quiz for a direct −78% Holiday Deal page and Simply Piano's bundle quiz is back to the $244 kit paywall with a new gift-first opening question.",
+ "what_changed": {
+  "imprint": "No web funnel captured. Ads: 1,500 active (+100), 0 new.",
+  "breeze": "childhood funnel: first screen now has a hero illustration and plain Male/Female buttons (avatar cards removed); “Can you relate…cope with difficult emotions” question replaced by “Have you had lower-body discomfort that was hard to understand?” (Yes/No/Not sure); name screen reworded to “Hey there, what should we call you?”; paywall unchanged. childhood_nontrial paywall: top illustration removed, prices unchanged ($9.99 / $19.99 / $29.99). Ad link try-breeze.com/childhood removed. Ads: 27 active (−1), 71 new.",
+  "simply-piano": "Bundle quiz no longer stops at the Black Friday $1 Casio page: our walk reaches the “Choose your plan” paywall again ($244 Keyboard + Simply Piano or $20/mo vs $243 app only). New opening question “What brings your family to piano?” and welcome screen “We turn the gift of piano into a lifelong skill!” replace the “Everything your child needs to learn piano” intro. Start funnels: answer order only, prices unchanged. Ad link start?flow=tea removed. Ads: 1,500 active (+580), 12 new.",
+  "memoryos": "No changes (paywall capture only). Spanish link still stuck at the email step. Ads: 4 active (0), 11 new.",
+  "chillio": "Paywall footer company changed from Coremove Limited (Nicosia, Cyprus) to AppMomentum Inc (Dover, DE); support email back to support@my-chillio.com; prices now shown in £ (£10.50 / £19.99 / £34.99), was $. Spanish link cleaning-game-es removed; cleaning-game-base captured for the first time (same plans in $). Ads: 30 active (+4), 17 new.",
+  "learna": "Main funnel shorter (39 → 37 screens): the “Your vocabulary test result” loader and one of the two email screens were removed; paywall unchanged ($1 7-day trial, then $9.99/week). New ad link onboarding-x5j8n9p2k7m4-k4r8v2 replaces onboarding-x5j8n9p2k7m4, first capture: same plans but $29.99 weekly renewal. Play Store link removed. Ads: 778 active (+124), 61 new.",
+  "copymind": "Email screen “Let’s Make It Personal” removed, so the paywall is now screen 37; plans unchanged. Ads: 0 active.",
+  "simply-sing": "No changes (answer order only); walk still stops at screen 1 and at the voice test. New app-store ad links (Play 11 ads, App Store 2 ads). Ads: 85 active (+50), 21 new.",
+  "yousician": "Holiday link no longer has a quiz or 7-day free trial: it opens a “Holiday Deal −78%” page and then “Save 78% with our Holiday Deal”: Premium+ 12 months $89.90 (was $359.88, $7.49/mo), Premium+ Family $118.00 ($9.83/mo), Premium $89.99, renewing at $159.99, 14-day money-back guarantee. Our walk looped between the two landing screens (stuck+paywall_direct, new). New ad link account.yousician.com/gift, first capture, same prices. Ads: 27 active (+10), 24 new.",
+  "smartyme": "No changes; walk still stuck on the first screen. Ads: 678 active (+492), 70 new.",
+  "simply-draw": "No changes ($120.00/year or $14.99/month, 7-day trial). 0 active ads.",
+  "skillsta-vocal-2": "No screen changes. After the email code our test still lands back on the quiz start.",
+  "skillsta-vocal-scanner": "No changes: paywall still $0.99 for 3 days, then $42.99 every 4 weeks.",
+  "skillsta-drawing": "No screen changes. After the email code our test still lands back on the quiz start."
+ },
+ "screens": [
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood_nontrial",
+   "n": 35,
+   "title": "Paywall header illustration removed",
+   "notes": [
+    "The illustration above the pie chart is gone; the pie chart now sits directly under “Your personalized childhood experience profile is ready”.",
+    "Plans unchanged: 1 week $9.99 ($1.43/day), 4 weeks $19.99 ($0.71/day, most popular), 12 weeks $29.99 ($0.36/day)."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 1,
+   "title": "Gender screen redesigned",
+   "notes": [
+    "Cartoon avatar cards replaced by a hero illustration of a sitting person at the top and two plain Male / Female buttons."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 7,
+   "title": "New physical-symptom question",
+   "notes": [
+    "“Have you had lower-body discomfort that was hard to understand?” with Yes / No / Not sure, in the “Your history” section.",
+    "It takes the slot of the removed statement question “I tend to cope with difficult emotions or memories in non-constructive ways”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 8,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 8,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 13,
+   "title": "Fact screen text changed",
+   "notes": [
+    "“Childhood trauma has different lasting mental effects on each gender” now reads “Women and men experience stress in different ways”, and “individual’s unique challenges” became “women's unique challenges”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 17,
+   "title": "Testimonial changed",
+   "notes": [
+    "Text-only review from Oliver replaced by a photo review from Emma: “Thanks to Breeze, at 28, I finally found self-acceptance and built fulfilling relationships!”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 29,
+   "title": "Name screen reworded",
+   "notes": [
+    "“One last thing, what do your friends call you?” with “We’ll use this to personalize your results.” is now “Hey there, what should we call you?” with no subtitle; placeholder “Enter your name”."
+   ]
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 29,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "breeze",
+   "funnel": "try-breeze.com/funnel/childhood",
+   "n": 39,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 1,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 8,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 16,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 22,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 26,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#child",
+   "n": 31,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 1,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 16,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 20,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 25,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 27,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/start#adult",
+   "n": 32,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 1,
+   "title": "Gift-first opening question",
+   "notes": [
+    "New first screen “What brings your family to piano?” with A meaningful gift / Just curious / My kid wants to learn / Encourage a new activity, plus App Store and Google Play badges.",
+    "Replaces the “Everything your child needs to learn piano” intro with a Get started button."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 2,
+   "title": "New welcome screen",
+   "notes": [
+    "“Welcome! We turn the gift of piano into a lifelong skill!” with a keyboard-and-tablet image and “Trusted by 16M+ families”."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 15,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 18,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 21,
+   "title": "Plan picker reached again instead of the Black Friday page",
+   "notes": [
+    "Keyboard + Simply Piano $244 or $20/mo (most popular, Casio CT-S200, “Only 9 units left”) vs Simply Piano only $243, both 12 months Premium with 2 profiles.",
+    "“Your kit offer ends in” timer and 30-day money-back guarantee; the Black Friday “$1 Casio” page is gone."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#child",
+   "n": 20,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#adult",
+   "n": 1,
+   "title": "Gift-first opening question",
+   "notes": [
+    "Same new first screen “What brings your family to piano?” as the child bundle link."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#adult",
+   "n": 2,
+   "title": "New welcome screen",
+   "notes": [
+    "“We’ve got everything they need to learn piano!” welcome screen added after the first question."
+   ]
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#adult",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#adult",
+   "n": 18,
+   "ignore": true
+  },
+  {
+   "app": "simply-piano",
+   "funnel": "join-piano.hellosimply.com/bundle-quiz#adult",
+   "n": 21,
+   "ignore": true
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 35,
+   "ignore": true
+  },
+  {
+   "app": "memoryos",
+   "funnel": "start.memoryos.com/new-h2?thm=light",
+   "n": 35,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "chillio",
+   "funnel": "quiz.get-chillio.app/qs/cleaning-game",
+   "n": 37,
+   "title": "Company and support email changed",
+   "notes": [
+    "Footer company changed from Coremove Limited, Nicosia, Cyprus to AppMomentum Inc, Dover, DE.",
+    "Support email changed from support@your-chillio.com back to support@my-chillio.com. Plans and 50% discounts unchanged."
+   ]
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 1,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 2,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 3,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 4,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 5,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 7,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 8,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 9,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 10,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 11,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 12,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 13,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 14,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 15,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 16,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 17,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 18,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 19,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 20,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 21,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 22,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 23,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 24,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 25,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 26,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 27,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 28,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 29,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 33,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 34,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 35,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 37,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 9,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 35,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "learna",
+   "funnel": "onboarding.ailearna.com/onboarding",
+   "n": 36,
+   "removed": true,
+   "title": "Vocabulary test result loader removed",
+   "notes": [
+    "The “Your vocabulary test result” loader between the email and name screens is no longer in the funnel; one of the two email screens was also removed."
+   ]
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 37,
+   "ignore": true
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 37,
+   "removed": true,
+   "title": "Second email screen removed",
+   "notes": [
+    "The “Let’s Make It Personal” email screen before the paywall is gone; the paywall is now screen 37 with the same plans."
+   ]
+  },
+  {
+   "app": "copymind",
+   "funnel": "app.copymind.me/welcome-quiz/gender",
+   "n": 38,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-sing",
+   "funnel": "join-sing.hellosimply.com/start",
+   "n": 3,
+   "ignore": true
+  },
+  {
+   "app": "simply-sing",
+   "funnel": "join-sing.hellosimply.com/start",
+   "n": 5,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 1,
+   "title": "Quiz replaced by a Holiday Deal landing page",
+   "notes": [
+    "“Holiday Deal −78%” hero: Yearly 12 months $89.90 (was $359.88), “Claim offer” button, 14-day money-back guarantee, “See all plans” link.",
+    "Screens 2–10 alternate between this page and a long “Our Holiday Deal is here” page with Get offer now / Buy as a gift buttons."
+   ]
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 2,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 3,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 4,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 5,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 6,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 7,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 8,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 9,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 10,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 11,
+   "title": "Holiday paywall without a free trial",
+   "notes": [
+    "“Save 78% with our Holiday Deal”, yearly tab: Premium+ 12 months $89.90 ($7.49/mo), Premium+ Family 4 accounts $118.00 ($9.83/mo), Premium $89.99.",
+    "Renews at $159.99; 14-day money-back guarantee. Last run this link ended on a 7-day free trial, then $159.99/year."
+   ]
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 1,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 2,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 3,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 4,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 5,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 6,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 7,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 8,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 9,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "yousician",
+   "funnel": "yousician.com/holiday/guitar",
+   "n": 10,
+   "removed": true,
+   "ignore": true
+  },
+  {
+   "app": "simply-draw",
+   "funnel": "join-draw.hellosimply.com/start?flow=baw",
+   "n": 3,
+   "ignore": true
+  }
+ ],
+ "amplitude": [
+  {
+   "funnel": "Vocal 2.0",
+   "topic": "vocal",
+   "period": "12–25 Dec",
+   "prev_period": "28 Nov – 11 Dec",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 93,
+     "prev_n": 20594
+    },
+    {
+     "label": "Loader",
+     "n": 11,
+     "prev_n": 2245
+    },
+    {
+     "label": "Email",
+     "n": 0,
+     "prev_n": 313
+    },
+    {
+     "label": "Paywall",
+     "n": 0,
+     "prev_n": 80
+    },
+    {
+     "label": "Purchase",
+     "n": 0,
+     "prev_n": 9
+    }
+   ]
+  },
+  {
+   "funnel": "Vocal Scanner",
+   "topic": "vocal",
+   "period": "12–25 Dec",
+   "prev_period": "28 Nov – 11 Dec",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 4354,
+     "prev_n": 19169
+    },
+    {
+     "label": "Loader",
+     "n": 617,
+     "prev_n": 1876
+    },
+    {
+     "label": "Email",
+     "n": 272,
+     "prev_n": 483
+    },
+    {
+     "label": "Paywall",
+     "n": 271,
+     "prev_n": 479
+    },
+    {
+     "label": "Purchase",
+     "n": 3,
+     "prev_n": 21
+    }
+   ]
+  },
+  {
+   "funnel": "Drawing",
+   "topic": "drawing",
+   "period": "12–25 Dec",
+   "prev_period": "28 Nov – 11 Dec",
+   "steps": [
+    {
+     "label": "Quiz start",
+     "n": 28966,
+     "prev_n": 19740
+    },
+    {
+     "label": "Loader",
+     "n": 3373,
+     "prev_n": 2747
+    },
+    {
+     "label": "Email",
+     "n": 247,
+     "prev_n": 253
+    },
+    {
+     "label": "Paywall",
+     "n": 62,
+     "prev_n": 63
+    },
+    {
+     "label": "Purchase",
+     "n": 2,
+     "prev_n": 6
+    }
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "title": "Check Vocal 2.0 traffic and the Scanner and Drawing paywalls.",
+   "detail": "Vocal 2.0 had 3–19 quiz starts a day for all of 12–25 Dec (93 total, 0 emails, 0 purchases), so its traffic has not come back since it dropped on 10–11 Dec. Scanner Paywall → Purchase fell to 1.1% (3 of 271, was 4.4%) and Drawing to 3.2% (2 of 62, was 9.5%), while Drawing quiz starts rose to 28,966 (+47%) and Loader → Email fell to 7.3% (was 9.2%).",
+   "seen_in": "Amplitude"
+  },
+  {
+   "title": "Test a holiday yearly deal on the Drawing paywall.",
+   "detail": "Yousician dropped its quiz and free trial for a direct “Save 78%” yearly offer ($89.90 instead of $359.88, 14-day money-back). A time-limited yearly plan could lift Drawing Paywall → Purchase, which is 2 of 62 this period.",
+   "seen_in": "Yousician holiday/guitar paywall"
+  },
+  {
+   "title": "Fix the walker for 7 funnels that stopped with “stuck”.",
+   "detail": "SmartyMe start.smartymeapp.com/quiz (screen 1), Simply Sing welcome?campaign_type=web_to_app (screen 1), Simply Sing /start (screen 7, the voice test), MemoryOS new-h2?mos_cfg=spanish (email screen 32), Chillio qs/cleaning-game and qs/cleaning-game-base (“stuck+paywall_direct” at screen 37), and Yousician holiday/guitar (“stuck+paywall_direct”, looped between the two Holiday Deal landing screens before reaching the paywall at 11). Simply Piano bundle-quiz#child is no longer stuck.",
+   "seen_in": "Run 2026-12-26 walk"
+  }
+ ]
+}
